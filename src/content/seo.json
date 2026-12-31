@@ -40,7 +40,9 @@
   "law": "Are claw machines legal? US states and Britain's rules",
   "online": "Online claw machines: real cranes played through a camera",
   "odd": "Kids stuck in claw machines, UFO Catcher Day and other oddities",
-  "before": "Before you play a claw machine: cost, odds and limits"
+  "before": "Before you play a claw machine: cost, odds and limits",
+  "money": "Claw machine business: who owns them and what they earn",
+  "research": "Do claw machines lead to gambling? What the studies found"
  },
  "noticed": [
   [
@@ -114,6 +116,14 @@
   [
    "How much have I spent?",
    "/before/#how-much-should-a-prize-cost-you"
+  ],
+  [
+   "Who owns this thing?",
+   "/money/#who-owns-the-claw-machine-in-a-supermarket"
+  ],
+  [
+   "Should I be letting my kid play?",
+   "/research/#do-claw-machines-lead-to-gambling"
   ]
  ],
  "aliases": {
@@ -138,6 +148,12 @@
   "what-did-toy-story-do": "toy story aliens pizza planet movie film",
   "where-is-the-biggest-claw-arcade": "largest biggest most world record guinness",
   "can-you-beat-a-claw-machine": "how to win win win beat tips trick",
-  "how-much-should-a-prize-cost-you": "cost spend budget worth price"
+  "how-much-should-a-prize-cost-you": "cost spend budget worth price",
+  "how-much-money-does-a-claw-machine-make": "profit income earn revenue business per week",
+  "who-owns-the-claw-machine-in-a-supermarket": "owner operator route store lobby",
+  "do-claw-machines-lead-to-gambling": "study kids children research harm",
+  "do-near-misses-make-you-play-again": "near miss psychology skinner almost",
+  "what-does-a-claw-machine-cost": "buy price new machine",
+  "why-do-governments-care-about-a-toy-machine": "bad for kids children"
  }
 }

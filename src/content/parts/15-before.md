@@ -11,7 +11,7 @@ A student interviewed in Tokyo spends up to 3,000 yen a visit, about 30 tries, a
 ### How do you avoid overspending on a claw machine?
 
 - **Set a limit first.** A Japanese travel guide's advice for visitors is to fix a personal ceiling before starting.[^clw-jeepe]
-- **Expect near misses.** A grab that lifts and lets go isn't evidence that the next one will hold.
+- **Expect near misses.** A grab that lifts and lets go isn't evidence that the [next one will hold](/research/#do-near-misses-make-you-play-again).
 - **Look for the rules on the machine.** Where a guarantee or the odds must be posted, as in Taiwan and China, read them.[^clw-legco]
 
 ### Is it gambling?
