@@ -178,5 +178,17 @@
   "answer": 1,
   "why": "Worth knowing when you read the income figures.",
   "section": "start"
+ },
+ {
+  "q": "What does the Korean name for a claw machine mean?",
+  "options": [
+   "Iron hand",
+   "Picking out a doll",
+   "Bad luck",
+   "Glass box"
+  ],
+  "answer": 1,
+  "why": "It is named for the prize.",
+  "section": "korea"
  }
 ]

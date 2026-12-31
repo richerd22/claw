@@ -252,6 +252,19 @@
  },
  {
   "n": 15,
+  "slug": "korea",
+  "title": "From 20 to 1,900",
+  "short": "In 2015 South Korea had about 20 claw machine arcades. Two years later it had 1,900. The reason most people give isn't a cheerful one.",
+  "url": "https://claw.cold.fyi/korea/",
+  "words": 315,
+  "sources": [
+   5,
+   95,
+   96
+  ]
+ },
+ {
+  "n": 16,
   "slug": "law",
   "title": "What the law says",
   "short": "Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.",
@@ -264,17 +277,17 @@
    29,
    88,
    94,
-   95,
-   96,
    97,
    98,
    99,
    100,
-   101
+   101,
+   102,
+   103
   ]
  },
  {
-  "n": 16,
+  "n": 17,
   "slug": "research",
   "title": "What the research says",
   "short": "Nearly everybody played these as a child. Several studies find that people who played them more often report more gambling as adults. That's a link in people's memories, not proof that one causes the other. And the famous idea that near misses keep you playing is shakier than it sounds.",
@@ -283,30 +296,30 @@
   "sources": [
    4,
    75,
-   102,
-   103,
    104,
    105,
    106,
-   107
+   107,
+   108,
+   109
   ]
  },
  {
-  "n": 17,
+  "n": 18,
   "slug": "online",
   "title": "Claws by phone",
   "short": "You can now play a real claw machine in a warehouse on the other side of the world through a camera feed. If you win, somebody puts the prize in a box and posts it.",
   "url": "https://claw.cold.fyi/online/",
   "words": 212,
   "sources": [
-   108,
-   109,
    110,
-   111
+   111,
+   112,
+   113
   ]
  },
  {
-  "n": 18,
+  "n": 19,
   "slug": "movie",
   "title": "The Claw is our master",
   "short": "Most people's idea of a claw machine comes from one scene in a 1995 film. It was invented in a single meeting, when somebody in the room said two words.",
@@ -314,26 +327,26 @@
   "words": 227,
   "sources": [
    13,
-   112
+   114
   ]
  },
  {
-  "n": 19,
+  "n": 20,
   "slug": "giant",
   "title": "The biggest and the most",
   "short": "The largest claw machine in the world is in the Philippines, and it's longer than most cars. The place with the most of them is in Yokohama.",
   "url": "https://claw.cold.fyi/giant/",
   "words": 213,
   "sources": [
-   113,
-   114,
    115,
    116,
-   117
+   117,
+   118,
+   119
   ]
  },
  {
-  "n": 20,
+  "n": 21,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Children keep climbing in. Japan has an official day for it. And customs officers in Thailand once opened a shipment of office furniture and found arcade machines.",
@@ -346,17 +359,17 @@
    43,
    45,
    89,
-   118,
-   119,
    120,
    121,
    122,
    123,
-   124
+   124,
+   125,
+   126
   ]
  },
  {
-  "n": 21,
+  "n": 22,
   "slug": "before",
   "title": "Before you put money in",
   "short": "A claw machine sells a chance at a prize, and the owner usually sets the odds. Decide what the try is worth to you before the first coin.",
@@ -372,7 +385,7 @@
    83,
    88,
    89,
-   125
+   127
   ]
  }
 ]
