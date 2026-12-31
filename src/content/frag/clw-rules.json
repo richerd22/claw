@@ -1,0 +1,162 @@
+[
+ {
+  "name": "United States (federal)",
+  "year": "1951",
+  "kind": "Ban",
+  "figure": "No interstate transport",
+  "detail": "The Johnson Act treated motor-driven, coin-fed diggers as gambling devices.",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+ },
+ {
+  "name": "United States (federal)",
+  "year": "1962",
+  "kind": "Carve-out",
+  "figure": "Crank only, no coin",
+  "detail": "The exemption for carnival claw, crane and digger machines, still in the code.",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1178"
+ },
+ {
+  "name": "Florida",
+  "year": "1989",
+  "kind": "Classification",
+  "figure": "Slot machine if chance is built in",
+  "detail": "Attorney general opinion 89-05.",
+  "source_url": "https://www.myfloridalegal.com/node/3517"
+ },
+ {
+  "name": "Florida",
+  "year": "2015",
+  "kind": "License",
+  "figure": "Family Amusement Games Act",
+  "detail": "Sets which prize games may run, where, and prize limits.",
+  "source_url": "https://www.flsenate.gov/laws/statutes/2024/546.10"
+ },
+ {
+  "name": "New Jersey",
+  "year": "",
+  "kind": "Certification",
+  "figure": "15 to 45 seconds to aim",
+  "detail": "Each crane model is certified. No prize may exceed what the claw can lift.",
+  "source_url": "https://njconsumeraffairs.gov/lgccc/Disclosures/Rainbow-Skill-Crane.pdf"
+ },
+ {
+  "name": "Arizona",
+  "year": "",
+  "kind": "Tampering",
+  "figure": "Claw must be able to grip",
+  "detail": "Altering a machine so the claw physically cannot grip prizes is banned.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "Britain",
+  "year": "2009",
+  "kind": "Prize cap",
+  "figure": "1 pound a play, 50 pound prize",
+  "detail": "Crane grabs are Category D gaming machines. No minimum age.",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
+ },
+ {
+  "name": "Japan",
+  "year": "2022",
+  "kind": "Prize cap",
+  "figure": "About 1,000 yen retail",
+  "detail": "Raised from 800 yen, the first change in 25 years.",
+  "source_url": "https://www.toy-people.com/?p=69750"
+ },
+ {
+  "name": "Japan",
+  "year": "",
+  "kind": "Banned prizes",
+  "figure": "Tobacco, alcohol, drugs, live animals",
+  "detail": "",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "South Korea",
+  "year": "2026",
+  "kind": "Prize cap",
+  "figure": "5,000 won",
+  "detail": "As reported in 2026.",
+  "source_url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
+ },
+ {
+  "name": "Singapore",
+  "year": "2024",
+  "kind": "Prize cap",
+  "figure": "Under S$100",
+  "detail": "From March 1, 2024. Prizes come from an approved list.",
+  "source_url": "https://www.police.gov.sg/business-e-services/apply-for-public-entertainment-licence/restrictions-imposed-on-prizes-for-games-offered-at-amusement-centre-and-fun-fairs"
+ },
+ {
+  "name": "Taiwan",
+  "year": "2002",
+  "kind": "Guarantee",
+  "figure": "Must be a guaranteed-win vending machine",
+  "detail": "The condition for operating in ordinary shops.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "Taiwan",
+  "year": "2024",
+  "kind": "Guarantee",
+  "figure": "NT$990 cap",
+  "detail": "The most a player can spend before the machine must pay out.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "Taiwan",
+  "year": "2024",
+  "kind": "Tampering",
+  "figure": "No obstacles or magnets",
+  "detail": "And at least 50 meters from schools.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "China",
+  "year": "",
+  "kind": "Disclosure",
+  "figure": "Odds must be shown",
+  "detail": "Probability-based machines display the range, such as a win every 15 or 30 tries.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "Hong Kong",
+  "year": "2022",
+  "kind": "License",
+  "figure": "None needed",
+  "detail": "A High Court ruling took ordinary venues out of the licensing regime.",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "name": "Hong Kong",
+  "year": "2026",
+  "kind": "Proposal",
+  "figure": "HK$5 a play, HK$300 prize",
+  "detail": "Proposed return to licensing.",
+  "source_url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
+ },
+ {
+  "name": "Thailand",
+  "year": "2004",
+  "kind": "Ban",
+  "figure": "Gambling machine",
+  "detail": "Supreme Court ruling, enforced from 2019, with a nationwide order in 2020.",
+  "source_url": "https://www.khaosodenglish.com/news/2019/06/26/decade-old-ban-on-claw-machines-finally-enforced/"
+ },
+ {
+  "name": "Thailand",
+  "year": "2022",
+  "kind": "Classification",
+  "figure": "Vending machine",
+  "detail": "A Chiang Mai prosecutor dropped one case on this ground.",
+  "source_url": "https://www.nationthailand.com/in-focus/40012857"
+ },
+ {
+  "name": "Brazil",
+  "year": "2024",
+  "kind": "Ban",
+  "figure": "Game of chance",
+  "detail": "Rio de Janeiro police seized machines under the ban on games of chance.",
+  "source_url": "https://thedailyrecord.com/2024/08/29/claw-machine-games-are-rio-de-janeiros-new-public-enemy/"
+ }
+]

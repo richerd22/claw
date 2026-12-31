@@ -1,0 +1,163 @@
+[
+ {
+  "date": "1896",
+  "label": "A converted toy",
+  "detail": "One account of the first candy digger.",
+  "era": "Diggers",
+  "source_url": "https://penny-arcade.info/cranes-diggers"
+ },
+ {
+  "date": "1926",
+  "label": "Erie Digger",
+  "detail": "The first digger made in numbers, cranked by hand.",
+  "era": "Diggers",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+ },
+ {
+  "date": "1932",
+  "label": "Miami Digger",
+  "detail": "Bartlett patents a digger with a motor and fills it with coins.",
+  "era": "Diggers",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+ },
+ {
+  "date": "1934",
+  "label": "A rival claim",
+  "detail": "Time credits the maker of the Photomatic with inventing the digger.",
+  "era": "Diggers",
+  "source_url": "https://www.collectorsweekly.com/stories/18939-photomatic-photographs-by-mutoscope-coll"
+ },
+ {
+  "date": "1951-01-02",
+  "label": "Johnson Act",
+  "detail": "Carrying gambling devices across state lines becomes a federal offense.",
+  "era": "Law",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1178"
+ },
+ {
+  "date": "1951-09",
+  "label": "Seizures",
+  "detail": "The FBI takes diggers from a carnival in North Carolina.",
+  "era": "Law",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+ },
+ {
+  "date": "1953",
+  "label": "24 diggers",
+  "detail": "A federal appeals court hears the case of machines seized entering Arkansas.",
+  "era": "Law",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/F2/202/647/216825/"
+ },
+ {
+  "date": "1962",
+  "label": "The carve-out",
+  "detail": "Congress exempts crank-operated carnival diggers.",
+  "era": "Law",
+  "source_url": "https://webarchive.library.unt.edu/web/20090305044212/http://www.usdoj.gov/criminal/oeo/docs/gamblingdvc-1962.pdf"
+ },
+ {
+  "date": "1965",
+  "label": "Crown 602",
+  "detail": "Taito builds Japan's first domestic crane game.",
+  "era": "Claws",
+  "source_url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
+ },
+ {
+  "date": "1974",
+  "label": "Back on coins",
+  "detail": "Federal enforcement fades and coin slots return.",
+  "era": "Law",
+  "source_url": "https://melmagazine.com/en-us/story/a-frustrating-history-of-the-claw-machine"
+ },
+ {
+  "date": "1985",
+  "label": "UFO Catcher",
+  "detail": "Sega stands the case upright and puts the prizes at eye level.",
+  "era": "Claws",
+  "source_url": "https://www.segasammy.co.jp/en/archives/ir/ar2017/history/"
+ },
+ {
+  "date": "1989-01-26",
+  "label": "Florida",
+  "detail": "The attorney general calls a crane with built-in chance a slot machine.",
+  "era": "Law",
+  "source_url": "https://www.myfloridalegal.com/node/3517"
+ },
+ {
+  "date": "1995",
+  "label": "The Claw",
+  "detail": "A film gives the machine a congregation.",
+  "era": "Claws",
+  "source_url": "https://breezewiki.discard.no/pixar/wiki/The_Claw"
+ },
+ {
+  "date": "2004",
+  "label": "Thailand",
+  "detail": "The Supreme Court classes claw machines as gambling.",
+  "era": "Law",
+  "source_url": "https://www.khaosodenglish.com/news/2019/06/26/decade-old-ban-on-claw-machines-finally-enforced/"
+ },
+ {
+  "date": "2013",
+  "label": "By phone",
+  "detail": "An online service starts streaming real machines from Japan.",
+  "era": "Claws",
+  "source_url": "https://m-s-y.com/en/app/review/toreba/"
+ },
+ {
+  "date": "2018",
+  "label": "Taiwan",
+  "detail": "7,361 claw venues, up from 169 five years earlier.",
+  "era": "Boom",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "date": "2020-08-29",
+  "label": "454",
+  "detail": "A Tokyo arcade sets the first of three records in two years.",
+  "era": "Boom",
+  "source_url": "https://www.siliconera.com/taito-sets-guinness-world-record-for-most-claw-crane-game-machines-at-a-single-venue/"
+ },
+ {
+  "date": "2022-03",
+  "label": "1,000 yen",
+  "detail": "Japan raises its prize ceiling.",
+  "era": "Law",
+  "source_url": "https://www.toy-people.com/?p=69750"
+ },
+ {
+  "date": "2022-07-22",
+  "label": "555",
+  "detail": "The record for most crane machines in one venue, in Yokohama.",
+  "era": "Boom",
+  "source_url": "https://guinnessworldrecords.com/world-records/100003-most-claw-crane-games-at-a-venue"
+ },
+ {
+  "date": "2024-03-01",
+  "label": "Singapore",
+  "detail": "Prizes capped under S$100.",
+  "era": "Law",
+  "source_url": "https://www.police.gov.sg/business-e-services/apply-for-public-entertainment-licence/restrictions-imposed-on-prizes-for-games-offered-at-amusement-centre-and-fun-fairs"
+ },
+ {
+  "date": "2024-08",
+  "label": "Rio",
+  "detail": "Police seize machines as games of chance.",
+  "era": "Law",
+  "source_url": "https://thedailyrecord.com/2024/08/29/claw-machine-games-are-rio-de-janeiros-new-public-enemy/"
+ },
+ {
+  "date": "2024-10",
+  "label": "Taiwan tightens",
+  "detail": "New directions for claw machine businesses.",
+  "era": "Law",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "date": "2026-05",
+  "label": "Hong Kong",
+  "detail": "The government proposes licensing claw shops again.",
+  "era": "Law",
+  "source_url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
+ }
+]

@@ -1,0 +1,143 @@
+{
+ "title": "The Claw: how claw machines work, who sets the odds and the law",
+ "description": "An independent, cited guide to the claw machine: the 1926 Erie Digger, the FBI seizures of 1951, how the claw and its settings work, whether it's rigged, Japan's UFO Catchers, the rules country by country, and what to know before you play.",
+ "faq": [
+  {
+   "q": "Are claw machines rigged?",
+   "a": "Most modern machines let the owner set how often the claw grips at full strength, and some calculate it from a target profit. The player controls where the claw goes but not how hard it closes."
+  },
+  {
+   "q": "How does a claw machine work?",
+   "a": "Motors move a gantry and carriage to position the claw, a cord lowers it, and an electromagnet closes it. The grip depends on the voltage the control board sends to that magnet."
+  },
+  {
+   "q": "Who invented the claw machine?",
+   "a": "No single inventor is known. Candy diggers existed in the 1890s. The first made in numbers was the Erie Digger of 1926, and William Bartlett patented the motor-driven Miami Digger in 1932."
+  },
+  {
+   "q": "Why does the claw drop the prize?",
+   "a": "Many machines use a strong voltage for the grab and a weaker one for the lift, and some have a setting for releasing a prize after picking it up."
+  },
+  {
+   "q": "Are claw machines gambling?",
+   "a": "It depends on the country. Thailand and Brazil treat them as gambling, Britain as a low-category gaming machine, Taiwan as a vending machine with a guaranteed win, and most US states as an amusement."
+  },
+  {
+   "q": "What is a UFO Catcher?",
+   "a": "Sega's crane game of 1985, which put the prizes at eye level in a bright cabinet. The name is now the general Japanese word for a crane game."
+  }
+ ],
+ "titles": {
+  "digger": "Who invented the claw machine? The Erie Digger of 1926",
+  "nickels": "The Miami Digger: the 1930s claw machine full of nickels",
+  "fbi": "Why claw machines were illegal: the Johnson Act and the FBI",
+  "return": "When claw machines came back: the 1980s, plush and Toy Story",
+  "inside": "How a claw machine works: gantry, solenoid and grip voltage",
+  "settings": "Are claw machines rigged? What the operator settings do",
+  "japan": "UFO Catchers: how crane games took over Japan's arcades",
+  "prizes": "Claw machine prizes: what they cost and what can't be one",
+  "world": "Claw machine laws by country: bans, prize caps and guarantees",
+  "law": "Are claw machines legal? US states and Britain's rules",
+  "online": "Online claw machines: real cranes played through a camera",
+  "odd": "Kids stuck in claw machines, UFO Catcher Day and other oddities",
+  "before": "Before you play a claw machine: cost, odds and limits"
+ },
+ "noticed": [
+  [
+   "It had it, then let go",
+   "/settings/#why-does-the-claw-drop-the-prize-halfway-up"
+  ],
+  [
+   "It barely closed",
+   "/inside/#what-decides-how-strong-the-grip-is"
+  ],
+  [
+   "Is this thing rigged?",
+   "/settings/#are-claw-machines-rigged"
+  ],
+  [
+   "The kid after me won first try",
+   "/settings/#how-often-does-the-claw-grip-properly"
+  ],
+  [
+   "Skill or luck?",
+   "/settings/#is-it-skill-or-chance"
+  ],
+  [
+   "What's inside one",
+   "/inside/#how-does-a-claw-machine-work"
+  ],
+  [
+   "Why is it called a UFO Catcher?",
+   "/japan/#what-is-a-ufo-catcher"
+  ],
+  [
+   "The prize sits on two bars",
+   "/japan/#what-are-the-different-kinds-of-crane-game"
+  ],
+  [
+   "A whole shop of claw machines",
+   "/world/#why-are-there-claw-machine-shops-everywhere-now"
+  ],
+  [
+   "It's banned here?",
+   "/world/#where-are-claw-machines-illegal"
+  ],
+  [
+   "Is this gambling?",
+   "/before/#is-it-gambling"
+  ],
+  [
+   "The FBI smashed them",
+   "/fbi/#what-happened-to-the-diggers"
+  ],
+  [
+   "It used to be a steam shovel",
+   "/digger/#what-was-the-erie-digger"
+  ],
+  [
+   "A box full of nickels",
+   "/nickels/#why-was-it-called-the-nickel-digger"
+  ],
+  [
+   "A kid climbed inside",
+   "/odd/#do-kids-really-get-stuck-inside-claw-machines"
+  ],
+  [
+   "I'm playing one on my phone",
+   "/online/#what-is-an-online-claw-machine"
+  ],
+  [
+   "Why are the prizes so cheap?",
+   "/japan/#why-are-japanese-prizes-never-worth-much"
+  ],
+  [
+   "How much have I spent?",
+   "/before/#how-much-should-a-prize-cost-you"
+  ]
+ ],
+ "aliases": {
+  "are-claw-machines-rigged": "rigged fixed scam fair cheat settings operator crane game",
+  "why-does-the-claw-drop-the-prize-halfway-up": "dropped drop drops prize prize lets go slips weak near miss falls",
+  "what-decides-how-strong-the-grip-is": "weak claw strength voltage loose barely closes grip",
+  "how-often-does-the-claw-grip-properly": "odds chance win rate payout how often percent 1 in",
+  "is-it-skill-or-chance": "skill luck chance game of",
+  "how-does-a-claw-machine-work": "mechanism inside works gantry motor crane game",
+  "who-invented-the-claw-machine": "inventor invented first history origin crane game",
+  "what-was-the-johnson-act": "why were illegal illegal were banned fbi 1951 law gambling device",
+  "what-is-a-ufo-catcher": "japan japanese sega crane game ufo",
+  "what-are-the-different-kinds-of-crane-game": "types bridge hashiwatashi bars two three prong",
+  "where-are-claw-machines-illegal": "banned ban thailand brazil illegal countries",
+  "which-countries-cap-claw-machine-prizes": "prize limit cap value maximum korea singapore",
+  "how-does-taiwan-regulate-claw-machines": "taiwan guaranteed win vending",
+  "are-claw-machines-legal-in-the-us": "legal states america law",
+  "how-does-britain-classify-claw-machines": "uk england category d crane grab",
+  "do-kids-really-get-stuck-inside-claw-machines": "child toddler stuck trapped climbed inside rescued firefighters",
+  "what-is-an-online-claw-machine": "app phone remote toreba clawee online live",
+  "is-it-gambling": "gambling addiction children kids",
+  "what-did-toy-story-do": "toy story aliens pizza planet movie film",
+  "where-is-the-biggest-claw-arcade": "largest biggest most world record guinness",
+  "can-you-beat-a-claw-machine": "how to win win win beat tips trick",
+  "how-much-should-a-prize-cost-you": "cost spend budget worth price"
+ }
+}

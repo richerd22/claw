@@ -1,0 +1,252 @@
+[
+ {
+  "n": 1,
+  "slug": "digger",
+  "title": "The digger",
+  "short": "The claw machine started as a toy steam shovel in a glass box. You turned a crank, it bit into a pile of candy, and whatever stayed in the bucket was yours. The first one sold in numbers was the Erie Digger of 1926.",
+  "url": "https://claw.cold.fyi/digger/",
+  "words": 326,
+  "sources": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "nickels",
+  "title": "The Miami Digger",
+  "short": "In 1932 a carnival man named William Bartlett patented a digger with an electric motor, filled it with nickels and silver dollars instead of candy, and refused to sell it to anybody. He ran thousands of them himself.",
+  "url": "https://claw.cold.fyi/nickels/",
+  "words": 286,
+  "sources": [
+   2,
+   5,
+   7
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "fbi",
+  "title": "The FBI and the sledgehammers",
+  "short": "A 1951 federal law aimed at slot machines caught carnival diggers too. Agents seized them, operators hid them, and for about 20 years a claw machine with a motor could not legally cross a state line.",
+  "url": "https://claw.cold.fyi/fbi/",
+  "words": 392,
+  "sources": [
+   2,
+   4,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "return",
+  "title": "The claw comes back",
+  "short": "The modern machine, with a three-fingered claw on a trolley, came from Europe and Japan around 1980. Within a decade it was in every pizza restaurant and supermarket lobby, and in 1995 a film made it a deity.",
+  "url": "https://claw.cold.fyi/return/",
+  "words": 314,
+  "sources": [
+   2,
+   4,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "inside",
+  "title": "Inside the glass",
+  "short": "Three motors move the claw and one electromagnet closes it. How hard it squeezes depends on how much electricity the machine sends to that magnet, and the machine decides that, not you.",
+  "url": "https://claw.cold.fyi/inside/",
+  "words": 383,
+  "sources": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "settings",
+  "title": "Is it rigged?",
+  "short": "Most modern claw machines let the owner set how often the claw grips at full strength. Some work out the number from the profit the owner wants. Whether that makes it a rigged game, a fair business or a slot machine depends on who you ask and which country you're standing in.",
+  "url": "https://claw.cold.fyi/settings/",
+  "words": 561,
+  "sources": [
+   4,
+   17,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "japan",
+  "title": "The UFO Catcher",
+  "short": "Japan turned the claw machine from a lobby novelty into the thing that keeps arcades open. Sega's UFO Catcher of 1985 put the prizes at eye level, plush and anime licenses did the rest, and crane games now bring in most of what Japanese arcades earn.",
+  "url": "https://claw.cold.fyi/japan/",
+  "words": 582,
+  "sources": [
+   12,
+   26,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "prizes",
+  "title": "What's in the box",
+  "short": "The prize decides everything else: how heavy the claw has to be, what the law allows, and whether anybody stops to play. In most of the world it's an anonymous plush. In Japan it's the reason to go to the arcade.",
+  "url": "https://claw.cold.fyi/prizes/",
+  "words": 382,
+  "sources": [
+   22,
+   29,
+   36,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "world",
+  "title": "Boom and ban",
+  "short": "In the last ten years, small shops containing nothing but claw machines have spread across East Asia by the thousand. Some governments cap the prizes. Some make the machine guarantee a win. Two treat it as gambling and send the police.",
+  "url": "https://claw.cold.fyi/world/",
+  "words": 560,
+  "sources": [
+   29,
+   39,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64
+  ]
+ },
+ {
+  "n": 10,
+  "slug": "law",
+  "title": "What the law says",
+  "short": "Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.",
+  "url": "https://claw.cold.fyi/law/",
+  "words": 399,
+  "sources": [
+   8,
+   25,
+   27,
+   29,
+   58,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "online",
+  "title": "Claws by phone",
+  "short": "You can now play a real claw machine in a warehouse on the other side of the world through a camera feed. If you win, somebody puts the prize in a box and posts it.",
+  "url": "https://claw.cold.fyi/online/",
+  "words": 212,
+  "sources": [
+   72,
+   73,
+   74,
+   75
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "odd",
+  "title": "The odd stuff",
+  "short": "Children keep climbing in. Japan has an official day for it. And customs officers in Thailand once opened a shipment of office furniture and found arcade machines.",
+  "url": "https://claw.cold.fyi/odd/",
+  "words": 332,
+  "sources": [
+   2,
+   30,
+   42,
+   43,
+   45,
+   59,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "before",
+  "title": "Before you put money in",
+  "short": "A claw machine sells a chance at a prize, and the owner usually sets the odds. Decide what the try is worth to you before the first coin.",
+  "url": "https://claw.cold.fyi/before/",
+  "words": 302,
+  "sources": [
+   12,
+   27,
+   29,
+   38,
+   39,
+   43,
+   53,
+   58,
+   59,
+   82
+  ]
+ }
+]

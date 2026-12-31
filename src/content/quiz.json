@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What was in an Erie Digger?",
+  "options": [
+   "Plush toys",
+   "Hard candy and small prizes",
+   "Nickels",
+   "Cigarettes"
+  ],
+  "answer": 1,
+  "why": "And it was lit by candles.",
+  "section": "digger"
+ },
+ {
+  "q": "What did William Bartlett put in the Miami Digger?",
+  "options": [
+   "Coins",
+   "Candy",
+   "Watches only",
+   "Tickets"
+  ],
+  "answer": 0,
+  "why": "Nickels on the floor, silver dollars on top.",
+  "section": "nickels"
+ },
+ {
+  "q": "Which law made electric diggers illegal to move between US states?",
+  "options": [
+   "The Volstead Act",
+   "The Johnson Act",
+   "The Wire Act",
+   "The Mann Act"
+  ],
+  "answer": 1,
+  "why": "Passed in January 1951.",
+  "section": "fbi"
+ },
+ {
+  "q": "What closes the claw?",
+  "options": [
+   "A spring",
+   "Compressed air",
+   "An electromagnet",
+   "The cord"
+  ],
+  "answer": 2,
+  "why": "A solenoid. More current, firmer grip.",
+  "section": "inside"
+ },
+ {
+  "q": "What does the board change to make the claw weaker?",
+  "options": [
+   "The cord length",
+   "The voltage",
+   "The motor speed",
+   "The claw size"
+  ],
+  "answer": 1,
+  "why": "One manual lists 38 volts strong and 10 weak.",
+  "section": "inside"
+ },
+ {
+  "q": "What did Sega's UFO Catcher change in 1985?",
+  "options": [
+   "It added a joystick",
+   "It put the prizes at eye level",
+   "It removed the coin slot",
+   "It used a magnet"
+  ],
+  "answer": 1,
+  "why": "A bright, upright case like a shop display.",
+  "section": "japan"
+ },
+ {
+  "q": "Roughly what share of Japanese arcade revenue comes from crane games?",
+  "options": [
+   "10 percent",
+   "25 percent",
+   "More than 60 percent",
+   "99 percent"
+  ],
+  "answer": 2,
+  "why": "Up from 20 percent in 1993.",
+  "section": "japan"
+ },
+ {
+  "q": "What must a claw machine in an ordinary Taiwanese shop do?",
+  "options": [
+   "Show its odds",
+   "Guarantee the prize after a set spend",
+   "Close at 10 p.m.",
+   "Take cards only"
+  ],
+  "answer": 1,
+  "why": "That's what makes it a vending machine in law.",
+  "section": "world"
+ },
+ {
+  "q": "How do children end up inside claw machines?",
+  "options": [
+   "Through the coin door",
+   "Through the prize chute",
+   "Over the top",
+   "Through the back panel"
+  ],
+  "answer": 1,
+  "why": "Usually in well under a minute.",
+  "section": "odd"
+ },
+ {
+  "q": "How many crane machines are in the record-holding arcade?",
+  "options": [
+   "155",
+   "355",
+   "555",
+   "955"
+  ],
+  "answer": 2,
+  "why": "Yokohama, July 2022.",
+  "section": "japan"
+ }
+]

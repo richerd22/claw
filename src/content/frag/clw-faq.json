@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Are claw machines rigged?",
+  "a": "Most modern machines let the owner set how often the claw grips at full strength, and some calculate it from a target profit. The player controls where the claw goes but not how hard it closes.",
+  "section": "settings"
+ },
+ {
+  "q": "How does a claw machine work?",
+  "a": "Motors move a gantry and carriage to position the claw, a cord lowers it, and an electromagnet closes it. The grip depends on the voltage the control board sends to that magnet.",
+  "section": "inside"
+ },
+ {
+  "q": "Who invented the claw machine?",
+  "a": "No single inventor is known. Candy diggers existed in the 1890s. The first made in numbers was the Erie Digger of 1926, and William Bartlett patented the motor-driven Miami Digger in 1932.",
+  "section": "digger"
+ },
+ {
+  "q": "Why does the claw drop the prize?",
+  "a": "Many machines use a strong voltage for the grab and a weaker one for the lift, and some have a setting for releasing a prize after picking it up.",
+  "section": "settings"
+ },
+ {
+  "q": "Are claw machines gambling?",
+  "a": "It depends on the country. Thailand and Brazil treat them as gambling, Britain as a low-category gaming machine, Taiwan as a vending machine with a guaranteed win, and most US states as an amusement.",
+  "section": "before"
+ },
+ {
+  "q": "What is a UFO Catcher?",
+  "a": "Sega's crane game of 1985, which put the prizes at eye level in a bright cabinet. The name is now the general Japanese word for a crane game.",
+  "section": "japan"
+ },
+ {
+  "q": "Why were claw machines illegal?",
+  "a": "The 1951 Johnson Act banned carrying gambling devices across US state lines, and motor-driven coin-operated diggers counted. Enforcement faded in the mid-1970s.",
+  "section": "fbi"
+ },
+ {
+  "q": "How much is a claw machine prize worth?",
+  "a": "Often there's a legal ceiling: about 1,000 yen in Japan, 50 pounds in Britain, under S$100 in Singapore.",
+  "section": "world"
+ },
+ {
+  "q": "Is claw machine skill or luck?",
+  "a": "Both. Placing the claw is skill. Grip strength is set by the machine, so on many machines skill only counts on the plays where the grip is strong.",
+  "section": "settings"
+ },
+ {
+  "q": "Where is the biggest claw machine arcade?",
+  "a": "An arcade in Yokohama, Japan, holds the Guinness record with 555 crane machines, set in July 2022.",
+  "section": "japan"
+ }
+]
