@@ -73,5 +73,30 @@
   "q": "How much does it cost to start a claw machine business?",
   "a": "Published figures run from about $3,000 for a single machine to $292,000 and up for a franchise. Most come from companies selling the machines.",
   "section": "start"
+ },
+ {
+  "q": "Is Key Master rigged?",
+  "a": "A 2021 lawsuit said that its default setting won't allow a win until 700 plays have been lost, and that the owner can change the number.",
+  "section": "key"
+ },
+ {
+  "q": "Who invented the coin pusher?",
+  "a": "Crompton's, a firm in Ramsgate, England. Its first was in 1963, and the famous one, Penny Falls, is usually dated to 1964.",
+  "section": "penny"
+ },
+ {
+  "q": "Can you buy Japanese prize figures?",
+  "a": "Not new, in a normal shop. Secondhand shops and exporters sell them.",
+  "section": "figures"
+ },
+ {
+  "q": "Can you buy a claw machine for your house?",
+  "a": "Yes. Toy ones cost about $30, and small commercial ones start at about $1,000.",
+  "section": "home"
+ },
+ {
+  "q": "What is a human claw machine?",
+  "a": "A ride where you hang in a harness over a pit of prizes and do the grabbing yourself. It costs about $20.",
+  "section": "human"
  }
 ]

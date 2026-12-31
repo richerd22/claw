@@ -19,3 +19,9 @@ Protest, mostly. PETA campaigned against them bar by bar, and gave an award to a
 The makers said the tanks were designed for the lobsters' health and that the animals sat in them quite contentedly.[^clw-lbpost]
 
 They were legal in most places.[^clw-mpr] They'd be against the rules in Japan and Taiwan, where a live animal [can't be a prize](/prizes/#what-can-t-be-a-prize).
+
+### Have other animals been used as prizes?
+
+In China, more than once, and it goes the same way every time. In early 2026 an arcade in Shenzhen had live hamsters in a claw machine. Visitors photographed them huddled in a corner. After the complaints it swapped them for fish and small turtles, and then reportedly took those out too.[^clw-hamster]
+
+A few weeks earlier it had been rabbits, hamsters and fish at a mall in Shanghai, where the company said that it had followed the rules.[^clw-shmall] That may be so. China has no national animal welfare law that covers a hamster.[^clw-hamster]

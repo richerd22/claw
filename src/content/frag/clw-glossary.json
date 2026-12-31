@@ -1,5 +1,59 @@
 [
  {
+  "term": "Auto-percentaging",
+  "definition": "A machine adjusting its own grip to hit a target payout.",
+  "section": "settings",
+  "source_url": "https://whyy.org/articles/new-jersey-lawmaker-wants-games-of-chance-to-clarify-the-odds"
+ },
+ {
+  "term": "Bridge",
+  "definition": "A Japanese setup in which a boxed prize rests across two bars. Also hashiwatashi.",
+  "section": "japan",
+  "source_url": "https://soranews24.com/2026/08/11/this-awesome-japanese-arcade-chain-has-crane-game-coaches-to-help-you-win-prizes/"
+ },
+ {
+  "term": "Carriage",
+  "definition": "The unit that rides across the gantry and holds the motor that raises and lowers the claw.",
+  "section": "inside",
+  "source_url": "https://www.scribd.com/document/672519525/toysoldier-singlemanual"
+ },
+ {
+  "term": "Category D",
+  "definition": "The lowest class of gaming machine in Britain, open to all ages.",
+  "section": "law",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
+ },
+ {
+  "term": "Claw strength",
+  "definition": "How hard the claw closes, set by the voltage sent to its coil.",
+  "section": "inside",
+  "source_url": "https://patents.google.com/patent/US6283475"
+ },
+ {
+  "term": "Clawcade",
+  "definition": "An arcade with nothing but claw machines.",
+  "section": "clawcade",
+  "source_url": "https://www.houstoniamag.com/arts-and-culture/pop-culture/claw-machine-craze-clawcade-houston/"
+ },
+ {
+  "term": "Coin pusher",
+  "definition": "Sliding shelves full of coins. Also called penny falls.",
+  "section": "penny",
+  "source_url": "https://en.wikipedia.org/wiki/Coin_pusher"
+ },
+ {
+  "term": "Crane Game Master",
+  "definition": "A title given by a Japanese association to people who pass its test.",
+  "section": "masters",
+  "source_url": "https://www.japantimes.co.jp/news/2016/05/10/national/japan-group-teaches-grab-toys-arcade-crane-games/"
+ },
+ {
+  "term": "Crane grab",
+  "definition": "British law's term for a claw machine.",
+  "section": "law",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
+ },
+ {
   "term": "Digger",
   "definition": "The original form of the game: a miniature steam shovel in a glass case.",
   "section": "digger",
@@ -12,22 +66,16 @@
   "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
  },
  {
-  "term": "Miami Digger",
-  "definition": "William Bartlett's motor-driven carnival digger of 1932. Also called the Nickel Digger.",
-  "section": "nickels",
-  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+  "term": "Gachapon",
+  "definition": "A Japanese capsule toy machine. You always get something.",
+  "section": "capsule",
+  "source_url": "https://en.wikipedia.org/wiki/Gashapon"
  },
  {
-  "term": "Johnson Act",
-  "definition": "The 1951 US law against carrying gambling devices across state lines.",
-  "section": "fbi",
-  "source_url": "https://www.law.cornell.edu/uscode/text/15/1178"
- },
- {
-  "term": "Trolley crane",
-  "definition": "The modern layout: a claw hanging from a carriage that runs on overhead rails.",
-  "section": "return",
-  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+  "term": "Game center",
+  "definition": "A Japanese arcade.",
+  "section": "japan",
+  "source_url": "https://www.jeepe.jp/en/articles/crane-game-guide-japan-1798"
  },
  {
   "term": "Gantry",
@@ -36,20 +84,110 @@
   "source_url": "https://www.scribd.com/document/672519525/toysoldier-singlemanual"
  },
  {
-  "term": "Carriage",
-  "definition": "The unit that rides across the gantry and holds the motor that raises and lowers the claw.",
-  "section": "inside",
-  "source_url": "https://www.scribd.com/document/672519525/toysoldier-singlemanual"
+  "term": "Guaranteed win",
+  "definition": "A rule that the machine must give up the prize once a set amount has been spent.",
+  "section": "world",
+  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "term": "Human Crane",
+  "definition": "A ride where you're the claw.",
+  "section": "human",
+  "source_url": "https://www.trendhunter.com/trends/dave-busters-human-crane"
+ },
+ {
+  "term": "Inhyeong ppopgi",
+  "definition": "The Korean name for a claw machine: picking out a doll.",
+  "section": "korea",
+  "source_url": "https://muse.jhu.edu/pub/5/article/908627"
+ },
+ {
+  "term": "Johnson Act",
+  "definition": "The 1951 US law against carrying gambling devices across state lines.",
+  "section": "fbi",
+  "source_url": "https://www.law.cornell.edu/uscode/text/15/1178"
+ },
+ {
+  "term": "Kakuritsu-ki",
+  "definition": "A \"probability machine,\" which grips at full strength only on some plays.",
+  "section": "japanplay",
+  "source_url": "https://journal.jpn.org/hobbies/ufo-catcher-survival-guide-win-prize-figures-without-overspending/"
+ },
+ {
+  "term": "Lafufu",
+  "definition": "A nickname for a counterfeit Labubu doll.",
+  "section": "fakes",
+  "source_url": "https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors"
+ },
+ {
+  "term": "Lobster Zone",
+  "definition": "A claw machine with live lobsters, found in American bars from the 1990s.",
+  "section": "lobster",
+  "source_url": "https://laist.com/news/animal-activists-target-long-beach"
+ },
+ {
+  "term": "Merchandiser",
+  "definition": "A machine that shows you prizes behind glass and makes you play for them.",
+  "section": "key",
+  "source_url": "https://en.wikipedia.org/wiki/Merchandiser"
+ },
+ {
+  "term": "Miami Digger",
+  "definition": "William Bartlett's motor-driven carnival digger of 1932. Also called the Nickel Digger.",
+  "section": "nickels",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
+ },
+ {
+  "term": "Near miss",
+  "definition": "A loss that looks almost like a win.",
+  "section": "research",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/31522339/"
+ },
+ {
+  "term": "Online crane",
+  "definition": "A real machine played remotely through a video feed.",
+  "section": "online",
+  "source_url": "https://en.softonic.com/articles/toreba-lets-you-control-a-real-arcade-crane-game-in-japan"
+ },
+ {
+  "term": "Payout rate",
+  "definition": "How often a machine is set to allow a win.",
+  "section": "settings",
+  "source_url": "https://arcade-museum.com/manuals-arcade/F/Fun-Zone-User-Manual-REV-1_00004.pdf"
+ },
+ {
+  "term": "Prize figure",
+  "definition": "A figure made to be won from a crane game, not sold new.",
+  "section": "figures",
+  "source_url": "https://mochiribbonjapan.com/blogs/blog/what-is-a-prize-figure"
+ },
+ {
+  "term": "Prize game",
+  "definition": "The Japanese industry's category for crane games and their relatives.",
+  "section": "prizes",
+  "source_url": "https://asianews.network/claw-machines-in-japan-thrive-by-expanding-to-everyday-prizes-diversifying-locations/"
+ },
+ {
+  "term": "Resetto",
+  "definition": "Japanese arcade word for asking staff to put a prize back in a fair position.",
+  "section": "japanplay",
+  "source_url": "https://tokyocheapo.com/entertainment/anime-and-gaming/crane-game-tips/"
+ },
+ {
+  "term": "Route",
+  "definition": "A set of machines in different locations, owned and serviced by one operator.",
+  "section": "money",
+  "source_url": "https://www.candymachines.com/blog/how-to-negotiate-revenue-share-agreements-for-your-claw-machines"
+ },
+ {
+  "term": "Skill crane",
+  "definition": "The trade's name for a claw machine.",
+  "section": "law",
+  "source_url": "https://njconsumeraffairs.gov/lgccc/Disclosures/Rainbow-Skill-Crane.pdf"
  },
  {
   "term": "Solenoid",
   "definition": "The electromagnet that closes the claw. More current, firmer grip.",
-  "section": "inside",
-  "source_url": "https://patents.google.com/patent/US6283475"
- },
- {
-  "term": "Claw strength",
-  "definition": "How hard the claw closes, set by the voltage sent to its coil.",
   "section": "inside",
   "source_url": "https://patents.google.com/patent/US6283475"
  },
@@ -60,28 +198,16 @@
   "source_url": "https://www.pandavending.com/MANUALS/TR_Series_Toy_Cranes_Manual.pdf"
  },
  {
-  "term": "Payout rate",
-  "definition": "How often a machine is set to allow a win.",
-  "section": "settings",
-  "source_url": "https://arcade-museum.com/manuals-arcade/F/Fun-Zone-User-Manual-REV-1_00004.pdf"
- },
- {
-  "term": "Auto-percentaging",
-  "definition": "A machine adjusting its own grip to hit a target payout.",
-  "section": "settings",
-  "source_url": "https://whyy.org/articles/new-jersey-lawmaker-wants-games-of-chance-to-clarify-the-odds"
- },
- {
-  "term": "Skill crane",
-  "definition": "The trade's name for a claw machine.",
-  "section": "law",
-  "source_url": "https://njconsumeraffairs.gov/lgccc/Disclosures/Rainbow-Skill-Crane.pdf"
- },
- {
-  "term": "UFO Catcher",
-  "definition": "Sega's 1985 crane game, and the general Japanese word for one.",
+  "term": "Three-claw",
+  "definition": "The round, three-fingered claw common outside Japan.",
   "section": "japan",
-  "source_url": "https://www.japantimes.co.jp/life/2025/06/24/digital/ufo-catcher-40th-anniversary-sega-arcade"
+  "source_url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
+ },
+ {
+  "term": "Trolley crane",
+  "definition": "The modern layout: a claw hanging from a carriage that runs on overhead rails.",
+  "section": "return",
+  "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
  },
  {
   "term": "Two-claw",
@@ -90,93 +216,9 @@
   "source_url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
  },
  {
-  "term": "Three-claw",
-  "definition": "The round, three-fingered claw common outside Japan.",
+  "term": "UFO Catcher",
+  "definition": "Sega's 1985 crane game, and the general Japanese word for one.",
   "section": "japan",
-  "source_url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
- },
- {
-  "term": "Bridge",
-  "definition": "A Japanese setup in which a boxed prize rests across two bars. Also hashiwatashi.",
-  "section": "japan",
-  "source_url": "https://soranews24.com/2026/08/11/this-awesome-japanese-arcade-chain-has-crane-game-coaches-to-help-you-win-prizes/"
- },
- {
-  "term": "Game center",
-  "definition": "A Japanese arcade.",
-  "section": "japan",
-  "source_url": "https://www.jeepe.jp/en/articles/crane-game-guide-japan-1798"
- },
- {
-  "term": "Prize game",
-  "definition": "The Japanese industry's category for crane games and their relatives.",
-  "section": "prizes",
-  "source_url": "https://asianews.network/claw-machines-in-japan-thrive-by-expanding-to-everyday-prizes-diversifying-locations/"
- },
- {
-  "term": "Crane grab",
-  "definition": "British law's term for a claw machine.",
-  "section": "law",
-  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
- },
- {
-  "term": "Category D",
-  "definition": "The lowest class of gaming machine in Britain, open to all ages.",
-  "section": "law",
-  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
- },
- {
-  "term": "Guaranteed win",
-  "definition": "A rule that the machine must give up the prize once a set amount has been spent.",
-  "section": "world",
-  "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
- },
- {
-  "term": "Online crane",
-  "definition": "A real machine played remotely through a video feed.",
-  "section": "online",
-  "source_url": "https://en.softonic.com/articles/toreba-lets-you-control-a-real-arcade-crane-game-in-japan"
- },
- {
-  "term": "Near miss",
-  "definition": "A loss that looks almost like a win.",
-  "section": "research",
-  "source_url": "https://pubmed.ncbi.nlm.nih.gov/31522339/"
- },
- {
-  "term": "Route",
-  "definition": "A set of machines in different locations, owned and serviced by one operator.",
-  "section": "money",
-  "source_url": "https://www.candymachines.com/blog/how-to-negotiate-revenue-share-agreements-for-your-claw-machines"
- },
- {
-  "term": "Resetto",
-  "definition": "Japanese arcade word for asking staff to put a prize back in a fair position.",
-  "section": "japanplay",
-  "source_url": "https://tokyocheapo.com/entertainment/anime-and-gaming/crane-game-tips/"
- },
- {
-  "term": "Kakuritsu-ki",
-  "definition": "A \"probability machine,\" which grips at full strength only on some plays.",
-  "section": "japanplay",
-  "source_url": "https://journal.jpn.org/hobbies/ufo-catcher-survival-guide-win-prize-figures-without-overspending/"
- },
- {
-  "term": "Lobster Zone",
-  "definition": "A claw machine with live lobsters, found in American bars from the 1990s.",
-  "section": "lobster",
-  "source_url": "https://laist.com/news/animal-activists-target-long-beach"
- },
- {
-  "term": "Lafufu",
-  "definition": "A nickname for a counterfeit Labubu doll.",
-  "section": "fakes",
-  "source_url": "https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors"
- },
- {
-  "term": "Inhyeong ppopgi",
-  "definition": "The Korean name for a claw machine: picking out a doll.",
-  "section": "korea",
-  "source_url": "https://muse.jhu.edu/pub/5/article/908627"
+  "source_url": "https://www.japantimes.co.jp/life/2025/06/24/digital/ufo-catcher-40th-anniversary-sega-arcade"
  }
 ]

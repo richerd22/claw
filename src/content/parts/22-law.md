@@ -36,4 +36,4 @@ As gaming machines, in the lowest category. A "crane grab" is a Category D machi
 
 Other Category D machines must display their target return to the player. Crane grabs and penny falls are exempt.[^clw-gc]
 
-In October 2025 the government opened a consultation on Category D stakes and prizes.[^clw-govuk]
+In October 2025 the government opened a consultation on Category D stakes and prizes.[^clw-govuk] It suggested keeping the price at one pound and raising the top prize from 50 pounds to 75. The consultation closed on January 30, 2026.[^clw-dcms75]

@@ -56,6 +56,14 @@
   "source_url": "https://www.flsenate.gov/laws/statutes/2024/546.10"
  },
  {
+  "name": "United States, trade pledge",
+  "year": "2017",
+  "kind": "Proposal",
+  "figure": "Voluntary",
+  "detail": "Members of the trade association promised machines that can be won by skill.",
+  "source_url": "https://en.wikipedia.org/wiki/Claw_vending_machine"
+ },
+ {
   "name": "Japan",
   "year": "2022",
   "kind": "Prize cap",
@@ -126,6 +134,14 @@
   "figure": "HK$5 a play, HK$300 prize",
   "detail": "Proposed return to licensing.",
   "source_url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
+ },
+ {
+  "name": "Britain, proposed",
+  "year": "2026",
+  "kind": "Proposal",
+  "figure": "£75",
+  "detail": "Top prize for a crane grab, up from £50. The price of a play would stay at £1.",
+  "source_url": "https://data.parliament.uk/DepositedPapers/Files/DEP2025-0669/Category_D_Gaming_Machines_and_Bingo_Licensing.pdf"
  },
  {
   "name": "New Jersey",

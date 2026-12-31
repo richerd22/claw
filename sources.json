@@ -79,684 +79,1014 @@
  },
  {
   "n": 14,
+  "key": "clw-dorset",
+  "title": "The BV: A short history of Dorset's seaside arcades (2026)",
+  "url": "https://www.theblackmorevale.co.uk/a-short-history-of-dorsets-seaside-arcades-from-penny-falls-to-pocket-screens/"
+ },
+ {
+  "n": 15,
+  "key": "clw-penmus",
+  "title": "Pennymachines Museum: Pushers",
+  "url": "https://pennymachines.co.uk/museum/pushers/"
+ },
+ {
+  "n": 16,
+  "key": "clw-penarena",
+  "title": "Pennymachines Forum: Coin pusher history",
+  "url": "https://pennymachines.co.uk/Forum/viewtopic.php?t=5437"
+ },
+ {
+  "n": 17,
+  "key": "clw-wpush",
+  "title": "Wikipedia: Coin pusher",
+  "url": "https://en.wikipedia.org/wiki/Coin_pusher"
+ },
+ {
+  "n": 18,
+  "key": "clw-thanet",
+  "title": "EasyChair preprint 10384: Regional histories of UK and Irish games",
+  "url": "https://easychair.org/publications/preprint/M8cS/open"
+ },
+ {
+  "n": 19,
+  "key": "clw-medal",
+  "title": "Wikipedia: Medal game",
+  "url": "https://en.wikipedia.org/wiki/Medal_game"
+ },
+ {
+  "n": 20,
   "key": "clw-manual",
   "title": "Toy Soldier crane: operator's manual",
   "url": "https://www.scribd.com/document/672519525/toysoldier-singlemanual"
  },
  {
-  "n": 15,
+  "n": 21,
   "key": "clw-pat4718",
   "title": "US Patent 4,718,667: Amusement device",
   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4718667"
  },
  {
-  "n": 16,
+  "n": 22,
   "key": "clw-pat628",
   "title": "US Patent 6,283,475: Apparatus and method for crane game claw control",
   "url": "https://patents.google.com/patent/US6283475"
  },
  {
-  "n": 17,
+  "n": 23,
   "key": "clw-panda",
   "title": "Panda Vending: TR Series toy cranes manual",
   "url": "https://www.pandavending.com/MANUALS/TR_Series_Toy_Cranes_Manual.pdf"
  },
  {
-  "n": 18,
+  "n": 24,
   "key": "clw-pat658",
   "title": "US Patent 6,588,760: Cylindrical crane game",
   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6588760"
  },
  {
-  "n": 19,
+  "n": 25,
   "key": "clw-funzone",
   "title": "Fun Zone crane: user manual",
   "url": "https://arcade-museum.com/manuals-arcade/F/Fun-Zone-User-Manual-REV-1_00004.pdf"
  },
  {
-  "n": 20,
+  "n": 26,
   "key": "clw-hackaday",
   "title": "Hackaday: How crane games are playing claw games with the player (2025)",
   "url": "https://hackaday.com/2025/01/04/how-crane-games-are-playing-claw-games-with-the-player"
  },
  {
-  "n": 21,
+  "n": 27,
   "key": "clw-gadget",
   "title": "Gadget Review: Operator manuals and claw machine settings",
   "url": "https://www.gadgetreview.com/tiktoker-exposes-how-arcade-claw-machines-are-rigged"
  },
  {
-  "n": 22,
+  "n": 28,
   "key": "clw-abc7",
   "title": "ABC7 New York: Investigation finds claw machines are rigged (2015)",
   "url": "https://abc7ny.com/claw-machines-rigged-games-gambling-are/965355/"
  },
  {
-  "n": 23,
+  "n": 29,
   "key": "clw-bustle",
   "title": "Bustle: Claw machines are rigged, video shows (2015)",
   "url": "https://www.bustle.com/articles/88083-claw-machines-are-rigged-video-expos-shows-so-that-explains-your-childhood-failure-at-chuck-e"
  },
  {
-  "n": 24,
+  "n": 30,
   "key": "clw-abcnews",
   "title": "ABC News: Arcade claw games rigged? (2012)",
   "url": "https://abcnews.go.com/blogs/headlines/2012/10/arcade-claw-games-rigged"
  },
  {
-  "n": 25,
+  "n": 31,
   "key": "clw-whyy",
   "title": "WHYY: New Jersey lawmaker wants games of chance to clarify the odds",
   "url": "https://whyy.org/articles/new-jersey-lawmaker-wants-games-of-chance-to-clarify-the-odds"
  },
  {
-  "n": 26,
+  "n": 32,
   "key": "clw-taipei",
   "title": "Taipei Times / AFP: How crane games conquered Japan's arcades (2025)",
   "url": "https://www.taipeitimes.com/News/biz/archives/2025/12/28/2003849609"
  },
  {
-  "n": 27,
+  "n": 33,
   "key": "clw-flago",
   "title": "Florida Attorney General: Opinion 89-05, crane game qualifies as slot machine",
   "url": "https://www.myfloridalegal.com/node/3517"
  },
  {
-  "n": 28,
+  "n": 34,
   "key": "clw-nst",
   "title": "New Straits Times / AFP: How claw machines took over Japan arcades",
   "url": "https://www.nst.com.my/amp/opinion/columnists/2025/12/1345509/how-claw-machines-took-over-japan-arcades"
  },
  {
-  "n": 29,
+  "n": 35,
   "key": "clw-legco",
   "title": "Hong Kong Legislative Council Research Office: Regulation of claw machine venues in Taiwan (2025)",
   "url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
  },
  {
-  "n": 30,
+  "n": 36,
+  "key": "clw-wclaw2",
+  "title": "Wikipedia: Claw machine, on the Fair Play Pledge",
+  "url": "https://en.wikipedia.org/wiki/Claw_vending_machine"
+ },
+ {
+  "n": 37,
+  "key": "clw-mlpat",
+  "title": "US Patent 9,802,116: Machine learning controller for prize machines",
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9802116"
+ },
+ {
+  "n": 38,
+  "key": "clw-kmpat",
+  "title": "Patent Arcade: Sega sued over Key Master (2021)",
+  "url": "https://www.patentarcade.com/2021/08/sega-sued-for-so-called-skills.html"
+ },
+ {
+  "n": 39,
+  "key": "clw-kmyahoo",
+  "title": "Yahoo Finance: The Key Master class action (2021)",
+  "url": "https://money.yahoo.com/class-action-lawsuit-against-sega-051059263.html"
+ },
+ {
+  "n": 40,
+  "key": "clw-kmcbr",
+  "title": "CBR: Sega faces a class action over Key Master (2021)",
+  "url": "https://www.cbr.com/sega-key-master-lawsuit/"
+ },
+ {
+  "n": 41,
+  "key": "clw-kmreport",
+  "title": "Class Actions Reporter: The Key Master complaint (2021)",
+  "url": "https://classactionsreporter.com/sega-key-master-arcade-game-rigging-class-action/"
+ },
+ {
+  "n": 42,
+  "key": "clw-wstack",
+  "title": "Wikipedia: Stacker (arcade game)",
+  "url": "https://en.wikipedia.org/wiki/Stacker_(arcade_game)"
+ },
+ {
+  "n": 43,
+  "key": "clw-stackman",
+  "title": "LAI Games: Stacker Vendor operator's manual, payout page",
+  "url": "https://www.manualslib.com/manual/1800756/Lai-Games-Stacker-Vendor.html?page=13"
+ },
+ {
+  "n": 44,
+  "key": "clw-stackmini",
+  "title": "LAI Games: Stacker Mini operator's manual (PDF)",
+  "url": "https://www.bmigaming.com/Games/Manuals/lai-games/stacker-mini-prize-redemption-game-operators-service-manual-laigames.pdf"
+ },
+ {
+  "n": 45,
+  "key": "clw-wmerch",
+  "title": "Wikipedia: Merchandiser",
+  "url": "https://en.wikipedia.org/wiki/Merchandiser"
+ },
+ {
+  "n": 46,
   "key": "clw-jt",
   "title": "The Japan Times: The UFO Catcher at 40 (2025)",
   "url": "https://www.japantimes.co.jp/life/2025/06/24/digital/ufo-catcher-40th-anniversary-sega-arcade"
  },
  {
-  "n": 31,
+  "n": 47,
   "key": "clw-segaretro",
   "title": "Sega Retro: UFO Catcher",
   "url": "https://segaretro.org/UFO_Catcher"
  },
  {
-  "n": 32,
+  "n": 48,
   "key": "clw-segasammy",
   "title": "Sega Sammy Holdings: A history",
   "url": "https://www.segasammy.co.jp/en/archives/ir/ar2017/history/"
  },
  {
-  "n": 33,
+  "n": 49,
   "key": "clw-tsunagu",
   "title": "Tsunagu Japan: Inside a crane game specialty center",
   "url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
  },
  {
-  "n": 34,
+  "n": 50,
   "key": "clw-hidden",
   "title": "Hidden Japan: UFO catchers",
   "url": "https://hiddenjapan.substack.com/p/ufo-catchers"
  },
  {
-  "n": 35,
+  "n": 51,
   "key": "clw-fmt",
   "title": "Free Malaysia Today / AFP: Hooked on the claw",
   "url": "https://www.freemalaysiatoday.com/category/leisure/2025/12/26/hooked-on-the-claw-how-crane-games-conquered-japans-arcades"
  },
  {
-  "n": 36,
+  "n": 52,
   "key": "clw-herald",
   "title": "Herald Business: Japan's crane game market tops 390 billion yen",
   "url": "https://biz.heraldcorp.com/article/10968256"
  },
  {
-  "n": 37,
+  "n": 53,
   "key": "clw-nippon",
   "title": "Nippon.com / Jiji Press: Claw machines top 200,000",
   "url": "https://www.nippon.com/en/articles/-/58971"
  },
  {
-  "n": 38,
+  "n": 54,
+  "key": "clw-tdbvgc",
+  "title": "Video Games Chronicle: Japan's arcades down by 8,000 in 10 years (2024)",
+  "url": "https://www.videogameschronicle.com/news/the-number-of-japan-arcades-has-declined-by-8000-in-10-years/"
+ },
+ {
+  "n": 55,
+  "key": "clw-tdbauto",
+  "title": "Automaton: Bankruptcies among Japan's arcades (2024)",
+  "url": "https://automaton-media.com/en/news/japans-arcades-are-in-crisis-increase-in-bankruptcies/"
+ },
+ {
+  "n": 56,
   "key": "clw-jeepe",
   "title": "Jeepe: Crane games in Japan, a beginner's guide",
   "url": "https://www.jeepe.jp/en/articles/crane-game-guide-japan-1798"
  },
  {
-  "n": 39,
+  "n": 57,
   "key": "clw-gamespark",
   "title": "Game Spark: National Police Agency restates the 1,000 yen prize limit (2026)",
   "url": "https://www.gamespark.jp/article/2026/07/08/169007.html"
  },
  {
-  "n": 40,
+  "n": 58,
   "key": "clw-toypeople",
   "title": "Toy People News: Japan raises the crane prize limit to 1,000 yen (2022)",
   "url": "https://www.toy-people.com/?p=69750"
  },
  {
-  "n": 41,
+  "n": 59,
   "key": "clw-goomba",
   "title": "Goomba Stomp: Japanese game centers, the crane game",
   "url": "https://goombastomp.com/?p=133857"
  },
  {
-  "n": 42,
+  "n": 60,
   "key": "clw-sora26",
   "title": "SoraNews24: An arcade chain with crane game coaches (2026)",
   "url": "https://soranews24.com/2026/08/11/this-awesome-japanese-arcade-chain-has-crane-game-coaches-to-help-you-win-prizes/"
  },
  {
-  "n": 43,
+  "n": 61,
   "key": "clw-smartlocal",
   "title": "The Smart Local: The world's most claw machines are in a Tokyo arcade",
   "url": "https://thesmartlocal.com/japan/worlds-most-claw-machines"
  },
  {
-  "n": 44,
+  "n": 62,
   "key": "clw-guinness",
   "title": "Guinness World Records: Most claw crane game machines at a single venue",
   "url": "https://guinnessworldrecords.com/world-records/100003-most-claw-crane-games-at-a-venue"
  },
  {
-  "n": 45,
+  "n": 63,
   "key": "clw-siliconera",
   "title": "Siliconera: Taito sets a Guinness record for claw machines (2020)",
   "url": "https://www.siliconera.com/taito-sets-guinness-world-record-for-most-claw-crane-game-machines-at-a-single-venue/"
  },
  {
-  "n": 46,
+  "n": 64,
   "key": "clw-timeout",
   "title": "Time Out Tokyo: Shinjuku arcade breaks the crane game record (2021)",
   "url": "https://www.timeout.com/tokyo/news/shinjuku-sega-arcade-breaks-guinness-world-record-for-the-most-crane-games-012121"
  },
  {
-  "n": 47,
+  "n": 65,
   "key": "clw-tpaul",
   "title": "Tokyo Paul: Japan's crane game culture",
   "url": "https://www.tokyopaul.com/claw-machines-japans-crane-game-culture-guide"
  },
  {
-  "n": 48,
+  "n": 66,
   "key": "clw-jjournal",
   "title": "Japan Cultural Journal: UFO Catcher survival guide",
   "url": "https://journal.jpn.org/hobbies/ufo-catcher-survival-guide-win-prize-figures-without-overspending/"
  },
  {
-  "n": 49,
+  "n": 67,
   "key": "clw-tcheapo",
   "title": "Tokyo Cheapo: Crane game tips",
   "url": "https://tokyocheapo.com/entertainment/anime-and-gaming/crane-game-tips/"
  },
  {
-  "n": 50,
+  "n": 68,
   "key": "clw-jinsider",
   "title": "Japan Insider: The rise of the UFO Catcher",
   "url": "https://japaninsider.com/japan-crane-games-ufo-catcher/"
  },
  {
-  "n": 51,
+  "n": 69,
+  "key": "clw-jtmaster",
+  "title": "The Japan Times: Group teaches how to grab toys in crane games (2016)",
+  "url": "https://www.japantimes.co.jp/news/2016/05/10/national/japan-group-teaches-grab-toys-arcade-crane-games/"
+ },
+ {
+  "n": 70,
+  "key": "clw-mlive",
+  "title": "MLive: Local man puts claw machine skills to good use (2009)",
+  "url": "https://www.mlive.com/news/bay-city/2009/12/local_man_puts_claw_machine_sk.html"
+ },
+ {
+  "n": 71,
+  "key": "clw-kold",
+  "title": "KOLD: Claw machine sisters get a gift of their own (2019)",
+  "url": "https://www.kold.com/2019/12/28/claw-machine-sisters-get-gift-their-own/"
+ },
+ {
+  "n": 72,
+  "key": "clw-loud",
+  "title": "Loudwire: Corpsegrinder donates toys he wins from claw machines (2021)",
+  "url": "https://loudwire.com/cannibal-corpse-corpsegrinder-donates-claw-machine-toys/"
+ },
+ {
+  "n": 73,
+  "key": "clw-jelly",
+  "title": "Awesome Jelly: 15,000 toys in a year (2017)",
+  "url": "https://awesomejelly.com/big-win-claw-machine/"
+ },
+ {
+  "n": 74,
   "key": "clw-gcfoi",
   "title": "Gambling Commission: Freedom of information response on Category D machines",
   "url": "https://www.gamblingcommission.gov.uk/about-us/freedomofinformation/category-d-machines"
  },
  {
-  "n": 52,
+  "n": 75,
   "key": "clw-sora20",
   "title": "SoraNews24: World record set for most crane games in one arcade (2020)",
   "url": "https://soranews24.com/2020/09/02/world-record-set-for-most-crane-games-in-one-arcade-with-new-game-center-in-tokyo/"
  },
  {
-  "n": 53,
+  "n": 76,
   "key": "clw-segafr",
   "title": "Sega Retro: UFO Catcher (franchise)",
   "url": "https://segaretro.org/Category:UFO_Catcher_(franchise)"
  },
  {
-  "n": 54,
+  "n": 77,
   "key": "clw-starafp",
   "title": "The Star / AFP: Hooked on the claw",
   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/26/hooked-on-the-claw-how-crane-games-conquered-japan039s-arcades"
  },
  {
-  "n": 55,
+  "n": 78,
   "key": "clw-ann",
   "title": "Asia News Network: Claw machines in Japan thrive by expanding to everyday prizes",
   "url": "https://asianews.network/claw-machines-in-japan-thrive-by-expanding-to-everyday-prizes-diversifying-locations/"
  },
  {
-  "n": 56,
+  "n": 79,
   "key": "clw-scmp",
   "title": "South China Morning Post / AP: Claw machines police in Brazil seized (2024)",
   "url": "https://www.scmp.com/lifestyle/entertainment/article/3276512/rigged-game-fake-toys-organised-crime-behind-claw-machines-police-brazil-seized"
  },
  {
-  "n": 57,
+  "n": 80,
+  "key": "clw-mochi",
+  "title": "Mochi Ribbon: What is a prize figure? (2026)",
+  "url": "https://mochiribbonjapan.com/blogs/blog/what-is-a-prize-figure"
+ },
+ {
+  "n": 81,
+  "key": "clw-kachi",
+  "title": "Kachi Collect: What is a prize figure? (2026)",
+  "url": "https://kachicollect.com/blog/en-ph/what-is-a-prize-figure/"
+ },
+ {
+  "n": 82,
+  "key": "clw-yukizi",
+  "title": "Yukizi: Prize figure and scale figure, what differs (2026)",
+  "url": "https://yukizi.com/guides/prize-figure-vs-scale-figure"
+ },
+ {
+  "n": 83,
+  "key": "clw-figguide",
+  "title": "Figure Collector's Guide: Prize figures",
+  "url": "https://figure-collector-s-guide.webnode.tw/figure-types/prize-figure-%E6%99%AF%E5%93%81/"
+ },
+ {
+  "n": 84,
+  "key": "clw-shumi",
+  "title": "Shumi Store: Four figure formats explained (2026)",
+  "url": "https://shumistore.com/blogs/news/nendoroid-figma-pop-up-parade-or-prize-figure-the-four-formats-explained-and-the-one-your-shelf-actually-needs"
+ },
+ {
+  "n": 85,
+  "key": "clw-gigonote",
+  "title": "Note: Why GiGO grew, and how game centers earn (2026)",
+  "url": "https://note.com/ccre1018/n/n5389e143c4c3?hl=en"
+ },
+ {
+  "n": 86,
+  "key": "clw-joelin",
+  "title": "Joe Lin: GiGO's origins and store count (2026)",
+  "url": "https://joelin.cc/en/p/9826"
+ },
+ {
+  "n": 87,
   "key": "clw-cpsc",
   "title": "US Consumer Product Safety Commission: Warning on lookalike Labubu dolls (2025)",
   "url": "https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors"
  },
  {
-  "n": 58,
+  "n": 88,
   "key": "clw-globalnews",
   "title": "Global News: Fake Labubu dolls and choking (2025)",
   "url": "https://globalnews.ca/news/11340790/lafufu-labubu-dolls-choking-hazard"
  },
  {
-  "n": 59,
+  "n": 89,
   "key": "clw-choice",
   "title": "Choice (Australia): Labubu warning",
   "url": "https://www.choice.com.au/babies-and-kids/children-and-safety/toys-and-safety-at-play/articles/labubu-warning"
  },
  {
-  "n": 60,
+  "n": 90,
   "key": "clw-govlab",
   "title": "UK Government: Product safety report, counterfeit Labubu plush",
   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-counterfeit-labubu-brown-plushie-2510-0065"
  },
  {
-  "n": 61,
+  "n": 91,
   "key": "clw-coaster",
   "title": "CoasterRadio: A real-life version of the claw game (2009)",
   "url": "http://blog.coasterradio.com/2009/11/real-life-version-of-claw-game.html"
  },
  {
-  "n": 62,
+  "n": 92,
   "key": "clw-cbslob",
   "title": "CBS Miami: A resident gets PETA's Lobster Defender Award",
   "url": "https://cbsnews.com/miami/news/palmetto-bay-resident-awarded-petas-lobster-defender-award"
  },
  {
-  "n": 63,
+  "n": 93,
   "key": "clw-laist",
   "title": "LAist: Activists target a \"Lobster Zone\" game",
   "url": "https://laist.com/news/animal-activists-target-long-beach"
  },
  {
-  "n": 64,
+  "n": 94,
   "key": "clw-shell",
   "title": "Center for Consumer Freedom: A different kind of shell game (1998)",
   "url": "https://consumerfreedom.com/articles/55-a-different-kind-of-shell-game/"
  },
  {
-  "n": 65,
+  "n": 95,
   "key": "clw-mpr",
   "title": "Minnesota Public Radio: New game offers live lobsters as a prize (2011)",
   "url": "https://www.mprnews.org/story/2011/05/05/lobster-zone"
  },
  {
-  "n": 66,
+  "n": 96,
   "key": "clw-nbclob",
   "title": "NBC Chicago: PETA nit-picks local lobster game (2010)",
   "url": "https://www.nbcchicago.com/news/local/peta-doesnt-find-local-lobster-game-fun/2093740/"
  },
  {
-  "n": 67,
+  "n": 97,
   "key": "clw-lbpost",
   "title": "Long Beach Post: Live lobster game gets the hook (2010)",
   "url": "https://lbpost.com/esd/hi-lo/pets/live-lobster-game-gets-the-hook-in-long-beach/"
  },
  {
-  "n": 68,
+  "n": 98,
   "key": "clw-vtimes",
   "title": "Vending Times: Animal-rights activists target Lobster Zone cranes",
   "url": "https://www.vendingtimes.com/articles/california-animalrights-activists-target-lobster-z-2563?iid=008028A12CB241E5AC8A221C8B00A8A2"
  },
  {
-  "n": 69,
+  "n": 99,
+  "key": "clw-hamster",
+  "title": "Mothership: Live hamsters in a claw machine (March 2026)",
+  "url": "https://mothership.sg/2026/03/shenzhen-arcade-used-live-hamsters-prizes-claw-machines/"
+ },
+ {
+  "n": 100,
+  "key": "clw-shmall",
+  "title": "Refer China: Live animals in a claw machine at a mall (January 2026)",
+  "url": "https://www.referchina.com/2026/01/live-animals-in-claw-machine-at.html"
+ },
+ {
+  "n": 101,
   "key": "clw-candy",
   "title": "CandyMachines.com: Revenue share agreements for claw machines",
   "url": "https://www.candymachines.com/blog/how-to-negotiate-revenue-share-agreements-for-your-claw-machines"
  },
  {
-  "n": 70,
+  "n": 102,
   "key": "clw-betsoncost",
   "title": "Betson: How much does it cost to start an arcade? (2025)",
   "url": "https://www.betson.com/how-much-does-it-cost-to-start-an-arcade/"
  },
  {
-  "n": 71,
+  "n": 103,
   "key": "clw-betson",
   "title": "Betson: Claw arcades, size and earnings (2025)",
   "url": "https://www.betson.com/the-clawwwww/"
  },
  {
-  "n": 72,
+  "n": 104,
   "key": "clw-bizva",
   "title": "BizQuest: 40-machine claw route for sale, Northern Virginia",
   "url": "https://www.bizquest.com/business-for-sale/40-claw-machine-route-8-12-hrs-week-50-000-income-no-virginia/BW2470543/"
  },
  {
-  "n": 73,
+  "n": 105,
   "key": "clw-elaut",
   "title": "Elaut: Claw machines for hospitality venues",
   "url": "https://www.elaut.com/all-news/claw-machines-for-hospitality-venues"
  },
  {
-  "n": 74,
+  "n": 106,
   "key": "clw-biznc",
   "title": "BizBuySell: Claw machine route for sale, North Carolina",
   "url": "https://www.bizbuysell.com/business-opportunity/profitable-claw-machine-route-north-carolina/2540729/"
  },
  {
-  "n": 75,
+  "n": 107,
   "key": "clw-hustle",
   "title": "The Hustle: The competitive claw machine boom",
   "url": "https://thehustle.co/originals/the-competitive-claw-machine-boom"
  },
  {
-  "n": 76,
+  "n": 108,
   "key": "clw-ypcost",
   "title": "YPFuns: Claw machine business cost (2026)",
   "url": "https://www.ypfuns.com/blog/claw-machine-business-cost-your-ultimate-2026-guide.html"
  },
  {
-  "n": 77,
+  "n": 109,
   "key": "clw-joyfun",
   "title": "Joyfun: Starting a claw machine business (2025)",
   "url": "https://www.joyfuncade.com/news/the-complete-guide-to-starting-a-profitable-claw-machine-arcade-business-221709.html"
  },
  {
-  "n": 78,
+  "n": 110,
   "key": "clw-pizza",
   "title": "Claw.pizza: How to start an arcade business (2026)",
   "url": "https://claw.pizza/blog/arcade-business-guide-2026"
  },
  {
-  "n": 79,
+  "n": 111,
   "key": "clw-funsen",
   "title": "Funsen: How to start a claw machine business (2026)",
   "url": "https://gz-funsen.com/how-to-start-a-claw-machine-business-guide/"
  },
  {
-  "n": 80,
+  "n": 112,
   "key": "clw-tongru",
   "title": "Tongru: How much do claw machines make?",
   "url": "https://trclawmachine.com/how-much-do-claw-machines-make/"
  },
  {
-  "n": 81,
+  "n": 113,
   "key": "clw-ypguide",
   "title": "YPFuns: Guide to a claw machine business (2026)",
   "url": "https://www.ypfuns.com/blog/ultimate-2026-guide-to-starting-a-highly-profitable-claw-machine-business.html"
  },
  {
-  "n": 82,
+  "n": 114,
   "key": "clw-gm",
   "title": "GM Arcade: How to start a claw machine business (2025)",
   "url": "https://gm-arcade.com/start-claw-machine-business/"
  },
  {
-  "n": 83,
+  "n": 115,
+  "key": "clw-costar",
+  "title": "CoStar News: Claw arcades snatch up retail space (July 2026)",
+  "url": "https://www.costar.com/article/1912621548/claw-arcades-snatch-up-retail-space-as-us-popularity-grows"
+ },
+ {
+  "n": 116,
+  "key": "clw-houston",
+  "title": "Houstonia: Why claw arcades are taking over Houston (2026)",
+  "url": "https://www.houstoniamag.com/arts-and-culture/pop-culture/claw-machine-craze-clawcade-houston/"
+ },
+ {
+  "n": 117,
+  "key": "clw-wsj",
+  "title": "The Wall Street Journal, via To Vima: The claw machine is king of the arcade again (August 2026)",
+  "url": "https://www.tovima.com/wsj/the-claw-machine-is-king-of-the-arcade-again-and-this-time-you-might-win/"
+ },
+ {
+  "n": 118,
+  "key": "clw-ohio",
+  "title": "Amusements and Attractions: A Japanese-style claw arcade opens in Ohio (November 2026)",
+  "url": "https://www.amusementsandattractions.com/amusements/news/japanese-style-claw-machine-arcade-opens-in-ohio-us"
+ },
+ {
+  "n": 119,
   "key": "clw-kt",
   "title": "The Korea Times: Claw machine craze sweeps Korea (2025)",
   "url": "https://www.koreatimes.co.kr/amp/southkorea/society/20250921/claw-machine-craze-sweeps-korea-but-experts-warn-of-addiction-risks"
  },
  {
-  "n": 84,
+  "n": 120,
   "key": "clw-star",
   "title": "The Star: Clamping down on claw machines (2026)",
   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/01/clamping-down-on-claw-machines"
  },
  {
-  "n": 85,
+  "n": 121,
   "key": "clw-agb",
   "title": "Asia Gaming Brief: Hong Kong targets claw machine boom with new licensing rules (2026)",
   "url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
  },
  {
-  "n": 86,
+  "n": 122,
   "key": "clw-spf",
   "title": "Singapore Police Force: Restrictions on prizes at amusement centres and fun fairs",
   "url": "https://www.police.gov.sg/business-e-services/apply-for-public-entertainment-licence/restrictions-imposed-on-prizes-for-games-offered-at-amusement-centre-and-fun-fairs"
  },
  {
-  "n": 87,
+  "n": 123,
   "key": "clw-yahoo",
   "title": "Yahoo News: Singapore arcades told to inform customers of the prize cap",
   "url": "https://malaysia.news.yahoo.com/arcade-and-fun-fair-operators-in-singapore-advised-to-inform-customers-about-upcoming-cap-of-prizes-to-not-more-than-100-in-value-161801044.html"
  },
  {
-  "n": 88,
+  "n": 124,
   "key": "clw-gc",
   "title": "Gambling Commission: Category D gaming machines",
   "url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/d-gaming-machines"
  },
  {
-  "n": 89,
+  "n": 125,
   "key": "clw-khaosod",
   "title": "Khaosod English: Decade-old ban on claw machines finally enforced (2019)",
   "url": "https://www.khaosodenglish.com/news/2019/06/26/decade-old-ban-on-claw-machines-finally-enforced/"
  },
  {
-  "n": 90,
+  "n": 126,
   "key": "clw-bkk",
   "title": "Bangkok Post: Interior ministry orders ban on claw crane machines nationwide",
   "url": "https://www.bangkokpost.com/thailand/general/1863574/interior-ministry-orders-ban-on-claw-crane-machines-nationwide"
  },
  {
-  "n": 91,
+  "n": 127,
   "key": "clw-nation",
   "title": "The Nation: Chiang Mai rules crane-claw machines are legal",
   "url": "https://www.nationthailand.com/in-focus/40012857"
  },
  {
-  "n": 92,
+  "n": 128,
   "key": "clw-thaiger",
   "title": "The Thaiger: Claw machine crackdown targets student routes (2025)",
   "url": "https://thethaiger.com/news/national/claw-machine-crackdown-in-thailand-targets-student-routes"
  },
  {
-  "n": 93,
+  "n": 129,
   "key": "clw-ap",
   "title": "Associated Press via The Daily Record: Claw machine games are Rio de Janeiro's new public enemy (2024)",
   "url": "https://thedailyrecord.com/2024/08/29/claw-machine-games-are-rio-de-janeiros-new-public-enemy/"
  },
  {
-  "n": 94,
+  "n": 130,
   "key": "clw-govuk",
   "title": "GOV.UK: Consultation on Category D gaming machines (2025)",
   "url": "https://www.gov.uk/government/consultations/consultation-on-category-d-gaming-machines-and-licensing-for-bingo-premises/category-d-gaming-machines"
  },
  {
-  "n": 95,
+  "n": 131,
   "key": "clw-muse",
   "title": "Karhulahti, Heljakka and Jo, Korean Studies: From Claw Crane to Toy Crane",
   "url": "https://muse.jhu.edu/pub/5/article/908627"
  },
  {
-  "n": 96,
+  "n": 132,
   "key": "clw-namu",
   "title": "NamuWiki: Drawing machine",
   "url": "https://en.namu.wiki/w/%EB%BD%91%EA%B8%B0%EA%B8%B0%EA%B3%84"
  },
  {
-  "n": 97,
+  "n": 133,
+  "key": "clw-cdqr",
+  "title": "China Daily: Claw machines and QR codes (2017)",
+  "url": "https://www.chinadaily.com.cn/a/201707/05/WS59bbe6b0a310ded8ac18b12f.html"
+ },
+ {
+  "n": 134,
+  "key": "clw-cdcount",
+  "title": "China Daily: Arcade clients claw way to success (2019)",
+  "url": "https://global.chinadaily.com.cn/a/201904/03/WS5ca4021da3104842260b4103.html"
+ },
+ {
+  "n": 135,
+  "key": "clw-twoc",
+  "title": "The World of Chinese: Claw back (2018)",
+  "url": "https://www.theworldofchinese.com/2018/10/claw-back/"
+ },
+ {
+  "n": 136,
+  "key": "clw-cdllj",
+  "title": "China Daily: LLJ and its limited-edition dolls (2019)",
+  "url": "http://www.chinadaily.com.cn/a/201905/17/WS5cde0b61a3104842260bc301.html"
+ },
+ {
+  "n": 137,
   "key": "clw-njcert",
   "title": "New Jersey Legalized Games of Chance Control Commission: Rainbow Skill Crane certification",
   "url": "https://njconsumeraffairs.gov/lgccc/Disclosures/Rainbow-Skill-Crane.pdf"
  },
  {
-  "n": 98,
+  "n": 138,
   "key": "clw-njlaw",
   "title": "New Jersey Division of Consumer Affairs: Amusement Games Licensing Law",
   "url": "https://www.njconsumeraffairs.gov/Statutes/Amusement-Games-Law.pdf"
  },
  {
-  "n": 99,
+  "n": 139,
   "key": "clw-cbs",
   "title": "CBS New York: New Jersey lawmaker wants to tighten grip on claw game",
   "url": "https://www.cbsnews.com/newyork/news/new-jersey-claw-game"
  },
  {
-  "n": 100,
+  "n": 140,
   "key": "clw-flstat",
   "title": "Florida Statutes: 546.10, amusement games or machines",
   "url": "https://www.flsenate.gov/laws/statutes/2024/546.10"
  },
  {
-  "n": 101,
+  "n": 141,
   "key": "clw-flbill",
   "title": "Florida Senate: Bill analysis, CS/SB 268 (2015)",
   "url": "https://flsenate.gov/Session/Bill/2015/268/Analyses/2015s0268.ri.PDF"
  },
  {
-  "n": 102,
+  "n": 142,
   "key": "clw-sora17",
   "title": "SoraNews24: Arcade owner arrested over crane games alleged to be unwinnable (2017)",
   "url": "https://soranews24.com/2017/12/26/japanese-arcade-owner-arrested-for-allegedly-rigging-crane-games-to-be-unwinnable/"
  },
  {
-  "n": 103,
+  "n": 143,
   "key": "clw-derby",
   "title": "Derby City Council: Gaming machine categories and restrictions",
   "url": "https://www.derby.gov.uk/licensing/gambling/gambling-permits/gaming-machine-categories-restrictions/"
  },
  {
-  "n": 104,
+  "n": 144,
+  "key": "clw-dcms75",
+  "title": "UK Parliament deposited papers: Category D consultation (2025, PDF)",
+  "url": "https://data.parliament.uk/DepositedPapers/Files/DEP2025-0669/Category_D_Gaming_Machines_and_Bingo_Licensing.pdf"
+ },
+ {
+  "n": 145,
   "key": "clw-bristol",
   "title": "University of Bristol: Childhood use of coin pusher and crane grab machines, and adult gambling",
   "url": "https://research-information.bris.ac.uk/en/publications/childhood-use-of-coin-pusher-and-crane-grab-machines-and-adult-ga/"
  },
  {
-  "n": 105,
+  "n": 146,
   "key": "clw-cqu",
   "title": "CQUniversity: Study on skill tester and crane grab machines (2021)",
   "url": "https://www.cqu.edu.au/news/708884/new-evidence-that-skill-tester--crane-grab-machines-groom-young-gamblers-says-cquni-study"
  },
  {
-  "n": 106,
+  "n": 147,
   "key": "clw-usstudy",
   "title": "Journal of Gambling Studies: Childhood use of coin pusher and crane grab machines, US sample (2023)",
   "url": "https://link.springer.com/article/10.1007/s10899-023-10261-8"
  },
  {
-  "n": 107,
+  "n": 148,
   "key": "clw-hungary",
   "title": "Childhood use of coin pusher and crane grab machines, and adult gambling: a conceptual replication",
   "url": "https://real.mtak.hu/172930"
  },
  {
-  "n": 108,
+  "n": 149,
   "key": "clw-nearrev",
   "title": "Journal of Gambling Studies: The near-miss effect in slot machines, a review and experiments",
   "url": "https://pubmed.ncbi.nlm.nih.gov/31522339/"
  },
  {
-  "n": 109,
+  "n": 150,
   "key": "clw-nearmiss",
   "title": "University of Alberta: Near misses may not encourage continued gambling (2019)",
   "url": "https://www.ualberta.ca/en/science/news/2019/september/gambling-behaviour-near-misses.html"
  },
  {
-  "n": 110,
+  "n": 151,
   "key": "clw-softonic",
   "title": "Softonic: Toreba lets you control a real arcade crane game in Japan",
   "url": "https://en.softonic.com/articles/toreba-lets-you-control-a-real-arcade-crane-game-in-japan"
  },
  {
-  "n": 111,
+  "n": 152,
   "key": "clw-msy",
   "title": "MSY: Claw Machine Game Toreba Live review",
   "url": "https://m-s-y.com/en/app/review/toreba/"
  },
  {
-  "n": 112,
+  "n": 153,
   "key": "clw-clawee",
   "title": "App Store: Clawee",
   "url": "https://apps.apple.com/nz/app/clawee/id1315539131"
  },
  {
-  "n": 113,
+  "n": 154,
   "key": "clw-toreba",
   "title": "App Store: Claw Machine Game Toreba Live",
   "url": "https://apps.apple.com/us/app/id634329875"
  },
  {
-  "n": 114,
+  "n": 155,
+  "key": "clw-wgash",
+  "title": "Wikipedia: Gashapon",
+  "url": "https://en.wikipedia.org/wiki/Gashapon"
+ },
+ {
+  "n": 156,
+  "key": "clw-kant",
+  "title": "Kantenna: Gacha-gacha, from 10 yen to a grown-up hobby (2026)",
+  "url": "https://kantenna.com/topic/japanese-capsule-toys-gacha-gacha-explained"
+ },
+ {
+  "n": 157,
+  "key": "clw-jrgacha",
+  "title": "Japanese Rituals: Gachapon (2026)",
+  "url": "https://japaneserituals.com/gachapon/"
+ },
+ {
+  "n": 158,
+  "key": "clw-raw60",
+  "title": "RawJPN: 60 years of Japan's capsule toys (2026)",
+  "url": "https://rawjpn.com/articles/gacha60"
+ },
+ {
+  "n": 159,
+  "key": "clw-nipgacha",
+  "title": "Nippon.com: Half a century of capsule toys",
+  "url": "https://www.nippon.com/en/japan-topics/g01212/"
+ },
+ {
+  "n": 160,
   "key": "clw-sfopixar",
   "title": "SFO Museum: Toy Story at 20",
   "url": "https://www.sfomuseum.org/exhibitions/toy-story-twenty/gallery"
  },
  {
-  "n": 115,
+  "n": 161,
+  "key": "clw-fun107",
+  "title": "Fun 107: The Human Crane in Providence (2025)",
+  "url": "https://fun107.com/providence-dave-busters-human-crane/"
+ },
+ {
+  "n": 162,
+  "key": "clw-trend",
+  "title": "Trend Hunter: The Dave & Buster's Human Crane (2025)",
+  "url": "https://www.trendhunter.com/trends/dave-busters-human-crane"
+ },
+ {
+  "n": 163,
+  "key": "clw-vicehuman",
+  "title": "Vice: Diamond rings and human crane machines (2026)",
+  "url": "https://www.vice.com/en/article/dave-busters-is-hiding-diamond-rings-in-human-crane-machines-for-valentines-day/"
+ },
+ {
+  "n": 164,
+  "key": "clw-socal",
+  "title": "Attractions 360, on X: The Human Crane and the one next door (2025)",
+  "url": "https://x.com/SoCal360/status/1904375529500999899?lang=en"
+ },
+ {
+  "n": 165,
   "key": "clw-gwrbig",
   "title": "Guinness World Records: World's largest claw machine (2026)",
   "url": "https://www.guinnessworldrecords.com/news/2026/2/worlds-largest-claw-machine-steals-spotlight-with-prizes-too-big-for-kids-to-carry"
  },
  {
-  "n": 116,
+  "n": 166,
   "key": "clw-gwrbig2",
   "title": "Guinness World Records: Largest claw machine",
   "url": "https://guinnessworldrecords.com/world-records/98581-largest-claw-machine"
  },
  {
-  "n": 117,
+  "n": 167,
   "key": "clw-gwrvisit",
   "title": "Guinness World Records: The venue with the most claw machines (2025)",
   "url": "https://www.guinnessworldrecords.com/news/2025/6/we-visited-japanese-venue-with-worlds-most-claw-crane-machines-to-find-secret-to-winning"
  },
  {
-  "n": 118,
+  "n": 168,
   "key": "clw-boing",
   "title": "Boing Boing: A 30-minute claw machine challenge (2025)",
   "url": "https://premium.boingboing.net/p/guinness-pro-attempts-30-minute-claw"
  },
  {
-  "n": 119,
+  "n": 169,
   "key": "clw-shinjuku",
   "title": "Yahoo News Singapore: Shinjuku arcade breaks the record (2021)",
   "url": "https://sg.news.yahoo.com/shinjuku-arcade-breaks-guinness-world-record-most-claw-machine-games-084453353.html"
  },
  {
-  "n": 120,
+  "n": 170,
+  "key": "clw-wmmini",
+  "title": "Walmart: Mini claw machine listings",
+  "url": "https://www.walmart.com/c/kp/mini-claw-machine"
+ },
+ {
+  "n": 171,
+  "key": "clw-candyused",
+  "title": "CandyMachines.com: Claw machine prices",
+  "url": "https://www.candymachines.com/collections/used-claw-machine-for-sale"
+ },
+ {
+  "n": 172,
+  "key": "clw-mpamuse",
+  "title": "M&P Amusement: Refurbished arcade claw machines",
+  "url": "https://mpamusement.com/collections/used-arcade-crane-machines"
+ },
+ {
+  "n": 173,
+  "key": "clw-pilot",
+  "title": "Lina Lopes: Claw-Pilot, a toy turned into a computer vision robot (2026)",
+  "url": "https://blog.linalopes.info/claw-pilot-turning-a-cheap-arcade-toy-into-a-computer-vision-robot/"
+ },
+ {
+  "n": 174,
+  "key": "clw-physics",
+  "title": "Crane Physics Lab: A physics-only claw machine simulator",
+  "url": "https://github.com/Koichi3333/crane-game-physics-lab"
+ },
+ {
+  "n": 175,
   "key": "clw-cbschi",
   "title": "CBS Chicago: Firefighters rescue toddler from toy claw machine (2018)",
   "url": "https://www.cbsnews.com/chicago/news/claw-machine-rescue"
  },
  {
-  "n": 121,
+  "n": 176,
   "key": "clw-npr",
   "title": "NPR: Florida child gets stuck in toy claw machine (2018)",
   "url": "https://www.npr.org/transcripts/584451821"
  },
  {
-  "n": 122,
+  "n": 177,
   "key": "clw-kdka",
   "title": "CBS Pittsburgh: Florida firefighters rescue child trapped in claw machine",
   "url": "https://www.cbsnews.com/pittsburgh/news/florida-child-trapped-claw-machine/"
  },
  {
-  "n": 123,
+  "n": 178,
   "key": "clw-fox19",
   "title": "FOX19: Kid rescued after climbing into claw machine (2025)",
   "url": "https://www.fox19.com/2025/07/10/kid-rescued-after-climbing-into-claw-machine-getting-stuck/?outputType=amp"
  },
  {
-  "n": 124,
+  "n": 179,
   "key": "clw-webster",
   "title": "WCAX: Fire department rescues toddler from claw machine (2026)",
   "url": "https://www.wcax.com/2026/02/14/fire-department-rescues-trapped-toddler-who-climbed-into-claw-machine/"
  },
  {
-  "n": 125,
+  "n": 180,
   "key": "clw-vt",
   "title": "Vending Times: Japanese arcade hosts skill crane workshop for youngsters",
   "url": "https://www.vendingtimes.com/news/japanese-arcade-hosts-skill-crane-workshop-for-youngsters/"
  },
  {
-  "n": 126,
+  "n": 181,
   "key": "clw-soracake",
   "title": "SoraNews24: A crane game that serves slices of cake (2019)",
   "url": "https://soranews24.com/2019/12/06/japanese-crane-game-serves-up-actual-slices-of-cake-and-we-got-some%E3%80%90photos%E3%80%91/"
  },
  {
-  "n": 127,
+  "n": 182,
   "key": "clw-ff",
   "title": "Financial Field: Are crane game prizes limited to 1,000 yen?",
   "url": "https://financial-field.com/living/entry-178437"

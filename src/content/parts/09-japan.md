@@ -29,6 +29,12 @@ It also changed who came in. Arcades of the 1970s and 1980s were seen as dark an
 
 "Crane games are keeping the sector afloat," a former arcade manager told Agence France-Presse.[^clw-taipei]
 
+### Are Japanese arcades making money?
+
+Not much of it. The number of arcades fell by about 8,000 in 10 years, and 18 firms went under in the year to March 2024, the most in five years.[^clw-tdbvgc] Of every 100 yen a customer puts in, the arcades that do turn a profit keep about six.[^clw-tdbauto]
+
+That's the risk of living on crane games. When plush and figures cost more, and the law won't let you charge as if they did, the difference comes out of your end.
+
 ### Why are Japanese prizes never worth much?
 
 Because the law treats a valuable prize as gambling. Arcades are regulated under the entertainment business law, and may not hand out prizes for results. The police tolerate crane games as long as each prize retails for roughly 1,000 yen or less.[^clw-jeepe][^clw-gamespark]

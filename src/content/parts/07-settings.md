@@ -43,3 +43,13 @@ A researcher in Japan describes the machine as "somewhere between a vending mach
 ### Can you tell how a machine is set?
 
 Not from the outside. That's the point of scattering the strong plays. Some places now make the owner tell you. China requires machines that work on probability to display the range, such as a guaranteed win every 15 or 30 tries. Taiwan caps what you can spend before the machine must give you the prize.[^clw-legco]
+
+### Has the industry promised to play fair?
+
+In the United States, some of it has. After a television report on the settings in 2016, the American Amusement Machine Association asked its members to sign a Fair Play Pledge. From 2017 their machines were supposed to be winnable by skill alone.[^clw-wclaw2]
+
+It binds the companies that signed. It doesn't tell you anything about the machine in front of you, which may be 15 years old or somebody else's.
+
+### Could a machine set itself?
+
+There's a patent for it. The inventor proposed a crane that watches its own results and keeps adjusting the strength of the claw, with the owner barely involved.[^clw-mlpat] It would be friendlier than a fixed rate, he argued. It would also be harder than ever to say whether you'd won by skill.

@@ -56,11 +56,25 @@
   "source_url": "https://webarchive.library.unt.edu/web/20090305044212/http://www.usdoj.gov/criminal/oeo/docs/gamblingdvc-1962.pdf"
  },
  {
+  "date": "1963",
+  "label": "Wheel A Win",
+  "detail": "Crompton's of Ramsgate starts pushing pennies.",
+  "era": "Return",
+  "source_url": "https://pennymachines.co.uk/museum/pushers/"
+ },
+ {
   "date": "1965",
   "label": "Crown 602",
   "detail": "Taito builds Japan's first domestic crane game.",
   "era": "Claws",
   "source_url": "https://tsunagujapan.com/tokyo-claw-crane-game-specialty-center-taito-station-fuchu-kururu"
+ },
+ {
+  "date": "1965",
+  "label": "Capsules",
+  "detail": "Gumball machines arrive in Japan and are filled with toys.",
+  "era": "Claws",
+  "source_url": "https://rawjpn.com/articles/gacha60"
  },
  {
   "date": "1974",
@@ -105,6 +119,13 @@
   "source_url": "https://www.khaosodenglish.com/news/2019/06/26/decade-old-ban-on-claw-machines-finally-enforced/"
  },
  {
+  "date": "2004",
+  "label": "Stacker",
+  "detail": "A game of blocks joins the claw by the door.",
+  "era": "Boom",
+  "source_url": "https://en.wikipedia.org/wiki/Stacker_(arcade_game)"
+ },
+ {
   "date": "2010-10",
   "label": "Hooked",
   "detail": "A Long Beach bar removes its lobster machine after protests.",
@@ -119,11 +140,32 @@
   "source_url": "https://m-s-y.com/en/app/review/toreba/"
  },
  {
+  "date": "2016-05-05",
+  "label": "Twelve skills",
+  "detail": "A girl of 12 wins Japan's contest for crane game masters.",
+  "era": "Boom",
+  "source_url": "https://www.japantimes.co.jp/news/2016/05/10/national/japan-group-teaches-grab-toys-arcade-crane-games/"
+ },
+ {
   "date": "2017",
   "label": "1,900 arcades",
   "detail": "South Korea had 20 two years before.",
   "era": "World",
   "source_url": "https://en.wikipedia.org/wiki/Claw_machine"
+ },
+ {
+  "date": "2017",
+  "label": "Scan to play",
+  "detail": "China's machines go cashless and leave the arcade.",
+  "era": "World",
+  "source_url": "https://www.chinadaily.com.cn/a/201707/05/WS59bbe6b0a310ded8ac18b12f.html"
+ },
+ {
+  "date": "2017-06",
+  "label": "Fair play",
+  "detail": "American makers sign a pledge.",
+  "era": "Law",
+  "source_url": "https://en.wikipedia.org/wiki/Claw_vending_machine"
  },
  {
   "date": "2018",
@@ -138,6 +180,13 @@
   "detail": "A Tokyo arcade sets the first of three records in two years.",
   "era": "Boom",
   "source_url": "https://www.siliconera.com/taito-sets-guinness-world-record-for-most-claw-crane-game-machines-at-a-single-venue/"
+ },
+ {
+  "date": "2021-07-12",
+  "label": "Key Master",
+  "detail": "A class action is filed in California.",
+  "era": "Law",
+  "source_url": "https://www.patentarcade.com/2021/08/sega-sued-for-so-called-skills.html"
  },
  {
   "date": "2022-03",
@@ -175,6 +224,13 @@
   "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
  },
  {
+  "date": "2025",
+  "label": "The Human Crane",
+  "detail": "You become the claw.",
+  "era": "Boom",
+  "source_url": "https://www.trendhunter.com/trends/dave-busters-human-crane"
+ },
+ {
   "date": "2025-07-05",
   "label": "Claw King",
   "detail": "The largest claw machine is measured in Cebu.",
@@ -189,10 +245,24 @@
   "source_url": "https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors"
  },
  {
+  "date": "2026-03",
+  "label": "Hamsters",
+  "detail": "An arcade in Shenzhen takes the animals out.",
+  "era": "World",
+  "source_url": "https://mothership.sg/2026/03/shenzhen-arcade-used-live-hamsters-prizes-claw-machines/"
+ },
+ {
   "date": "2026-05",
   "label": "Hong Kong",
   "detail": "The government proposes licensing claw shops again.",
   "era": "Law",
   "source_url": "https://agbrief.com/news/hong-kong/10/05/2026/hong-kongs-claw-machine-boom-has-a-gambling-problem/"
+ },
+ {
+  "date": "2026-07",
+  "label": "The clawcade",
+  "detail": "Claw arcades move into American malls.",
+  "era": "Boom",
+  "source_url": "https://www.costar.com/article/1912621548/claw-arcades-snatch-up-retail-space-as-us-popularity-grows"
  }
 ]

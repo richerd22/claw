@@ -49,7 +49,16 @@
   "movie": "How the claw scene got into Toy Story",
   "giant": "The largest claw machine in the world, drawn to scale",
   "start": "How to start a claw machine business: costs, cuts and caveats",
-  "korea": "Claw machines in South Korea: from 20 arcades to 1,900"
+  "korea": "Claw machines in South Korea: from 20 arcades to 1,900",
+  "key": "Is Key Master rigged? How Key Master and Stacker really work",
+  "penny": "Coin pushers: who invented them and how they work",
+  "clawcade": "Clawcades: why claw machine arcades took over in 2026",
+  "china": "China's claw machine boom: QR codes, malls and Panyu",
+  "capsule": "What is gachapon? Capsule machines and claw machines compared",
+  "human": "Human claw machines: what they are and what they cost",
+  "figures": "Prize figures: why Japan's crane game figures aren't for sale",
+  "masters": "Claw machine champions, and where the toys go",
+  "home": "Can you buy a claw machine for your home? What it costs"
  },
  "noticed": [
   [
@@ -155,6 +164,30 @@
   [
    "They were on a date at the claw machine",
    "/korea/#who-plays"
+  ],
+  [
+   "It was a game with a key and an iPhone",
+   "/key/#is-key-master-rigged"
+  ],
+  [
+   "The coins were hanging off the edge",
+   "/penny/#how-does-a-coin-pusher-work"
+  ],
+  [
+   "You turn a handle and get a little ball",
+   "/capsule/#what-is-gachapon"
+  ],
+  [
+   "They lowered my friend into a pit of toys",
+   "/human/#what-is-a-human-claw-machine"
+  ],
+  [
+   "I want one at home",
+   "/home/#can-you-buy-a-claw-machine-for-your-house"
+  ],
+  [
+   "How is that guy so good at this?",
+   "/masters/#what-do-they-actually-do"
   ]
  ],
  "aliases": {
@@ -165,7 +198,7 @@
   "is-it-skill-or-chance": "skill luck chance game of",
   "how-does-a-claw-machine-work": "mechanism inside works gantry motor crane game",
   "who-invented-the-claw-machine": "inventor invented first history origin crane game",
-  "what-was-the-johnson-act": "why were illegal illegal were banned fbi 1951 law gambling device why were claw machines illegal banned",
+  "what-was-the-johnson-act": "why were illegal illegal were banned fbi 1951 law gambling device why were claw machines illegal banned why were claw machines illegal banned",
   "what-is-a-ufo-catcher": "japan japanese sega crane game ufo",
   "what-are-the-different-kinds-of-crane-game": "types bridge hashiwatashi bars two three prong",
   "where-are-claw-machines-illegal": "banned ban thailand brazil illegal countries",
@@ -178,7 +211,7 @@
   "is-it-gambling": "gambling addiction children kids",
   "what-did-toy-story-do": "toy story aliens pizza planet movie film",
   "where-is-the-biggest-claw-arcade": "largest biggest most world record guinness",
-  "can-you-beat-a-claw-machine": "how to win win win beat tips trick how to win tips tricks",
+  "can-you-beat-a-claw-machine": "how to win win win beat tips trick how to win tips tricks how to win beat tips",
   "how-much-should-a-prize-cost-you": "cost spend budget worth price",
   "how-much-money-does-a-claw-machine-make": "profit income earn revenue business per week",
   "who-owns-the-claw-machine-in-a-supermarket": "owner operator route store lobby",
@@ -193,6 +226,16 @@
   "can-you-ask-staff-to-move-the-prize": "japan help reset staff",
   "how-much-does-it-cost-to-start-a-claw-machine-business": "start business route franchise buy side hustle passive income",
   "why-did-claw-machines-take-off-in-south-korea": "korea korean kdrama seoul boom",
-  "what-is-a-claw-machine-called-in-korean": "inhyeong ppopgi"
+  "what-is-a-claw-machine-called-in-korean": "inhyeong ppopgi",
+  "is-key-master-rigged": "prize locker keyhole iphone game",
+  "can-you-win-the-big-prize-on-stacker": "blocks light game major prize",
+  "who-invented-the-coin-pusher": "penny falls 2p machine tuppenny",
+  "what-is-gachapon": "gashapon gacha capsule toy",
+  "what-is-a-human-claw-machine": "human crane dave and busters",
+  "what-is-a-prize-figure": "banpresto sega furyu taito anime figure",
+  "can-you-buy-a-claw-machine-for-your-house": "home own mini toy buy a claw machine for sale",
+  "what-is-a-clawcade": "claw arcade shop mall",
+  "why-did-claw-machines-boom-in-china": "qr code wechat alipay scan",
+  "how-do-you-win-a-prize-on-a-japanese-crane-game": "how to win tips technique"
  }
 }

@@ -60,11 +60,11 @@
  },
  {
   "n": 5,
-  "slug": "inside",
-  "title": "Inside the glass",
-  "short": "Three motors move the claw and one electromagnet closes it. How hard it squeezes depends on how much electricity the machine sends to that magnet, and the machine decides that, not you.",
-  "url": "https://claw.cold.fyi/inside/",
-  "words": 400,
+  "slug": "penny",
+  "title": "The avalanche that never comes",
+  "short": "Thousands of coins lean over an edge, and one more has to do it. The coin pusher was invented in a seaside town in Kent in the early 1960s by a firm that thought it would last a summer.",
+  "url": "https://claw.cold.fyi/penny/",
+  "words": 405,
   "sources": [
    14,
    15,
@@ -76,37 +76,34 @@
  },
  {
   "n": 6,
-  "slug": "settings",
-  "title": "Is it rigged?",
-  "short": "Most modern claw machines let the owner set how often the claw grips at full strength. Some work out the number from the profit the owner wants. Whether that makes it a rigged game, a fair business or a slot machine depends on who you ask and which country you're standing in.",
-  "url": "https://claw.cold.fyi/settings/",
-  "words": 561,
+  "slug": "inside",
+  "title": "Inside the glass",
+  "short": "Three motors move the claw and one electromagnet closes it. How hard it squeezes depends on how much electricity the machine sends to that magnet, and the machine decides that, not you.",
+  "url": "https://claw.cold.fyi/inside/",
+  "words": 400,
   "sources": [
-   4,
-   17,
-   19,
    20,
    21,
    22,
    23,
    24,
-   25,
-   26,
-   27,
-   28,
-   29
+   25
   ]
  },
  {
   "n": 7,
-  "slug": "japan",
-  "title": "The UFO Catcher",
-  "short": "Japan turned the claw machine from a lobby novelty into the thing that keeps arcades open. Sega's UFO Catcher of 1985 put the prizes at eye level, plush and anime licenses did the rest, and crane games now bring in most of what Japanese arcades earn.",
-  "url": "https://claw.cold.fyi/japan/",
-  "words": 582,
+  "slug": "settings",
+  "title": "Is it rigged?",
+  "short": "Most modern claw machines let the owner set how often the claw grips at full strength. Some work out the number from the profit the owner wants. Whether that makes it a rigged game, a fair business or a slot machine depends on who you ask and which country you're standing in.",
+  "url": "https://claw.cold.fyi/settings/",
+  "words": 699,
   "sources": [
-   12,
+   4,
+   23,
+   25,
    26,
+   27,
+   28,
    29,
    30,
    31,
@@ -115,7 +112,17 @@
    34,
    35,
    36,
-   37,
+   37
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "key",
+  "title": "The ones that look easy",
+  "short": "Next to the claw machine there's often a box with a real prize in it, such as a phone or a console, and a game a child could play. Line up the key. Stop the block. The easier it looks, the more plays the manual asks for.",
+  "url": "https://claw.cold.fyi/key/",
+  "words": 468,
+  "sources": [
    38,
    39,
    40,
@@ -123,69 +130,49 @@
    42,
    43,
    44,
-   45,
-   46
+   45
   ]
  },
  {
-  "n": 8,
+  "n": 9,
+  "slug": "japan",
+  "title": "The UFO Catcher",
+  "short": "Japan turned the claw machine from a lobby novelty into the thing that keeps arcades open. Sega's UFO Catcher of 1985 put the prizes at eye level, plush and anime licenses did the rest, and crane games now bring in most of what Japanese arcades earn.",
+  "url": "https://claw.cold.fyi/japan/",
+  "words": 671,
+  "sources": [
+   12,
+   32,
+   35,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64
+  ]
+ },
+ {
+  "n": 10,
   "slug": "japanplay",
   "title": "Playing in Japan",
   "short": "A Japanese crane game isn't a slower version of the one at home. You're not meant to lift the prize. You're meant to move it a little at a time, and when you're stuck you ask a member of staff, who will help.",
   "url": "https://claw.cold.fyi/japanplay/",
   "words": 283,
   "sources": [
-   47,
-   48,
-   49,
-   50
-  ]
- },
- {
-  "n": 9,
-  "slug": "prizes",
-  "title": "What's in the box",
-  "short": "The prize decides everything else: how heavy the claw has to be, what the law allows, and whether anybody stops to play. In most of the world it's an anonymous plush. In Japan it's the reason to go to the arcade.",
-  "url": "https://claw.cold.fyi/prizes/",
-  "words": 382,
-  "sources": [
-   22,
-   29,
-   36,
-   51,
-   52,
-   53,
-   54,
-   55,
-   56
-  ]
- },
- {
-  "n": 10,
-  "slug": "fakes",
-  "title": "Fakes in the glass",
-  "short": "Whatever children want this year, a machine somewhere is full of copies of it. In 2025 that was Labubu, and safety officials in the United States and Britain warned that the fakes could choke a child.",
-  "url": "https://claw.cold.fyi/fakes/",
-  "words": 292,
-  "sources": [
-   57,
-   58,
-   59,
-   60
-  ]
- },
- {
-  "n": 11,
-  "slug": "lobster",
-  "title": "The one with real lobsters",
-  "short": "From the 1990s some American bars had a claw machine with live lobsters in it. Catch one and the kitchen cooked it. Animal welfare groups hated it, and most of them are gone.",
-  "url": "https://claw.cold.fyi/lobster/",
-  "words": 294,
-  "sources": [
-   61,
-   62,
-   63,
-   64,
    65,
    66,
    67,
@@ -193,65 +180,164 @@
   ]
  },
  {
+  "n": 11,
+  "slug": "masters",
+  "title": "The people who are good at it",
+  "short": "Japan has a test for it, with 12 skills and a certificate. Elsewhere people teach themselves, end up with a garage full of bears, and give them to a hospital.",
+  "url": "https://claw.cold.fyi/masters/",
+  "words": 390,
+  "sources": [
+   69,
+   70,
+   71,
+   72,
+   73
+  ]
+ },
+ {
   "n": 12,
+  "slug": "prizes",
+  "title": "What's in the box",
+  "short": "The prize decides everything else: how heavy the claw has to be, what the law allows, and whether anybody stops to play. In most of the world it's an anonymous plush. In Japan it's the reason to go to the arcade.",
+  "url": "https://claw.cold.fyi/prizes/",
+  "words": 382,
+  "sources": [
+   28,
+   35,
+   52,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "figures",
+  "title": "Not for sale",
+  "short": "The boxed figures in Japanese crane games are made to be won. Four companies turn out new ones every month. You can't buy them new in a shop, so there's a whole second trade in selling them anyway.",
+  "url": "https://claw.cold.fyi/figures/",
+  "words": 309,
+  "sources": [
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86
+  ]
+ },
+ {
+  "n": 14,
+  "slug": "fakes",
+  "title": "Fakes in the glass",
+  "short": "Whatever children want this year, a machine somewhere is full of copies of it. In 2025 that was Labubu, and safety officials in the United States and Britain warned that the fakes could choke a child.",
+  "url": "https://claw.cold.fyi/fakes/",
+  "words": 292,
+  "sources": [
+   87,
+   88,
+   89,
+   90
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "lobster",
+  "title": "The one with real lobsters",
+  "short": "From the 1990s some American bars had a claw machine with live lobsters in it. Catch one and the kitchen cooked it. Animal welfare groups hated it, and most of them are gone.",
+  "url": "https://claw.cold.fyi/lobster/",
+  "words": 398,
+  "sources": [
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100
+  ]
+ },
+ {
+  "n": 16,
   "slug": "money",
   "title": "The claw business",
   "short": "The store usually doesn't own the claw machine by its door. An operator does, and gives the store a cut. A good machine can earn hundreds of dollars a week. Listings from people selling their routes suggest many earn a lot less.",
   "url": "https://claw.cold.fyi/money/",
   "words": 351,
   "sources": [
-   69,
-   70,
-   71,
-   72,
-   73,
-   74,
-   75
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
   ]
  },
  {
-  "n": 13,
+  "n": 17,
   "slug": "start",
   "title": "Should you start one?",
   "short": "There are a great many videos of people emptying claw machines and holding up the cash. There are far fewer of them restocking on a Tuesday. This is what the published numbers say, who published them, and what they leave out. It isn't advice.",
   "url": "https://claw.cold.fyi/start/",
   "words": 398,
   "sources": [
-   76,
-   77,
-   78,
-   79,
-   80,
-   81,
-   82
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
   ]
  },
  {
-  "n": 14,
+  "n": 18,
+  "slug": "clawcade",
+  "title": "The clawcade",
+  "short": "For 40 years America kept its claw machines by the door. In 2026 they got the whole shop. Whether you find that charming seems to depend on who's paying.",
+  "url": "https://claw.cold.fyi/clawcade/",
+  "words": 344,
+  "sources": [
+   115,
+   116,
+   117,
+   118
+  ]
+ },
+ {
+  "n": 19,
   "slug": "world",
   "title": "Boom and ban",
   "short": "In the last ten years, small shops containing nothing but claw machines have spread across East Asia by the thousand. Some governments cap the prizes. Some make the machine guarantee a win. Two treat it as gambling and send the police.",
   "url": "https://claw.cold.fyi/world/",
   "words": 560,
   "sources": [
-   29,
-   39,
-   83,
-   84,
-   85,
-   86,
-   87,
-   88,
-   89,
-   90,
-   91,
-   92,
-   93,
-   94
+   35,
+   57,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130
   ]
  },
  {
-  "n": 15,
+  "n": 20,
   "slug": "korea",
   "title": "From 20 to 1,900",
   "short": "In 2015 South Korea had about 20 claw machine arcades. Two years later it had 1,900. The reason most people give isn't a cheerful one.",
@@ -259,35 +345,50 @@
   "words": 315,
   "sources": [
    5,
-   95,
-   96
+   131,
+   132
   ]
  },
  {
-  "n": 16,
+  "n": 21,
+  "slug": "china",
+  "title": "Scan to play",
+  "short": "Around 2015 China's claw machines stopped needing coins, or change, or staff. You scanned a code with your phone. Within a couple of years they were in every mall, and nobody can agree how many there were.",
+  "url": "https://claw.cold.fyi/china/",
+  "words": 365,
+  "sources": [
+   133,
+   134,
+   135,
+   136
+  ]
+ },
+ {
+  "n": 22,
   "slug": "law",
   "title": "What the law says",
   "short": "Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.",
   "url": "https://claw.cold.fyi/law/",
-  "words": 399,
+  "words": 425,
   "sources": [
    8,
-   25,
-   27,
-   29,
-   88,
-   94,
-   97,
-   98,
-   99,
-   100,
-   101,
-   102,
-   103
+   31,
+   33,
+   35,
+   124,
+   130,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144
   ]
  },
  {
-  "n": 17,
+  "n": 23,
   "slug": "research",
   "title": "What the research says",
   "short": "Nearly everybody played these as a child. Several studies find that people who played them more often report more gambling as adults. That's a link in people's memories, not proof that one causes the other. And the famous idea that near misses keep you playing is shakier than it sounds.",
@@ -295,31 +396,46 @@
   "words": 392,
   "sources": [
    4,
-   75,
-   104,
-   105,
-   106,
    107,
-   108,
-   109
+   145,
+   146,
+   147,
+   148,
+   149,
+   150
   ]
  },
  {
-  "n": 18,
+  "n": 24,
   "slug": "online",
   "title": "Claws by phone",
   "short": "You can now play a real claw machine in a warehouse on the other side of the world through a camera feed. If you win, somebody puts the prize in a box and posts it.",
   "url": "https://claw.cold.fyi/online/",
   "words": 212,
   "sources": [
-   110,
-   111,
-   112,
-   113
+   151,
+   152,
+   153,
+   154
   ]
  },
  {
-  "n": 19,
+  "n": 25,
+  "slug": "capsule",
+  "title": "The other machine by the door",
+  "short": "A capsule machine has no claw, no skill and no losing. You always get something. You just don't know what. Japan borrowed it from America in 1965, and now has more than half a million of them.",
+  "url": "https://claw.cold.fyi/capsule/",
+  "words": 308,
+  "sources": [
+   155,
+   156,
+   157,
+   158,
+   159
+  ]
+ },
+ {
+  "n": 26,
   "slug": "movie",
   "title": "The Claw is our master",
   "short": "Most people's idea of a claw machine comes from one scene in a 1995 film. It was invented in a single meeting, when somebody in the room said two words.",
@@ -327,26 +443,55 @@
   "words": 227,
   "sources": [
    13,
-   114
+   160
   ]
  },
  {
-  "n": 20,
+  "n": 27,
+  "slug": "human",
+  "title": "You are the claw",
+  "short": "For about $20 an arcade will strap you into a harness, hoist you over a pit of inflatables and lower you in. You have to do the grabbing.",
+  "url": "https://claw.cold.fyi/human/",
+  "words": 258,
+  "sources": [
+   161,
+   162,
+   163,
+   164
+  ]
+ },
+ {
+  "n": 28,
   "slug": "giant",
   "title": "The biggest and the most",
   "short": "The largest claw machine in the world is in the Philippines, and it's longer than most cars. The place with the most of them is in Yokohama.",
   "url": "https://claw.cold.fyi/giant/",
   "words": 213,
   "sources": [
-   115,
-   116,
-   117,
-   118,
-   119
+   165,
+   166,
+   167,
+   168,
+   169
   ]
  },
  {
-  "n": 21,
+  "n": 29,
+  "slug": "home",
+  "title": "One of your own",
+  "short": "A toy one costs about $30, and a real one starts around $1,000. If you own it, you get to choose the settings, and you find out something about yourself.",
+  "url": "https://claw.cold.fyi/home/",
+  "words": 287,
+  "sources": [
+   170,
+   171,
+   172,
+   173,
+   174
+  ]
+ },
+ {
+  "n": 30,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Children keep climbing in. Japan has an official day for it. And customs officers in Thailand once opened a shipment of office furniture and found arcade machines.",
@@ -354,22 +499,22 @@
   "words": 366,
   "sources": [
    2,
-   30,
-   42,
-   43,
-   45,
-   89,
-   120,
-   121,
-   122,
-   123,
-   124,
+   46,
+   60,
+   61,
+   63,
    125,
-   126
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181
   ]
  },
  {
-  "n": 22,
+  "n": 31,
   "slug": "before",
   "title": "Before you put money in",
   "short": "A claw machine sells a chance at a prize, and the owner usually sets the odds. Decide what the try is worth to you before the first coin.",
@@ -377,15 +522,15 @@
   "words": 303,
   "sources": [
    12,
-   27,
-   29,
-   38,
-   39,
-   43,
-   83,
-   88,
-   89,
-   127
+   33,
+   35,
+   56,
+   57,
+   61,
+   119,
+   124,
+   125,
+   182
   ]
  }
 ]

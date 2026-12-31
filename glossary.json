@@ -30,6 +30,24 @@
   "source_url": "https://patents.google.com/patent/US6283475"
  },
  {
+  "term": "Clawcade",
+  "definition": "An arcade with nothing but claw machines.",
+  "section": "clawcade",
+  "source_url": "https://www.houstoniamag.com/arts-and-culture/pop-culture/claw-machine-craze-clawcade-houston/"
+ },
+ {
+  "term": "Coin pusher",
+  "definition": "Sliding shelves full of coins. Also called penny falls.",
+  "section": "penny",
+  "source_url": "https://en.wikipedia.org/wiki/Coin_pusher"
+ },
+ {
+  "term": "Crane Game Master",
+  "definition": "A title given by a Japanese association to people who pass its test.",
+  "section": "masters",
+  "source_url": "https://www.japantimes.co.jp/news/2016/05/10/national/japan-group-teaches-grab-toys-arcade-crane-games/"
+ },
+ {
   "term": "Crane grab",
   "definition": "British law's term for a claw machine.",
   "section": "law",
@@ -48,6 +66,12 @@
   "source_url": "https://www.mentalfloss.com/article/82524/dime-after-dime-gripping-history-claw-machines"
  },
  {
+  "term": "Gachapon",
+  "definition": "A Japanese capsule toy machine. You always get something.",
+  "section": "capsule",
+  "source_url": "https://en.wikipedia.org/wiki/Gashapon"
+ },
+ {
   "term": "Game center",
   "definition": "A Japanese arcade.",
   "section": "japan",
@@ -64,6 +88,12 @@
   "definition": "A rule that the machine must give up the prize once a set amount has been spent.",
   "section": "world",
   "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "term": "Human Crane",
+  "definition": "A ride where you're the claw.",
+  "section": "human",
+  "source_url": "https://www.trendhunter.com/trends/dave-busters-human-crane"
  },
  {
   "term": "Inhyeong ppopgi",
@@ -96,6 +126,12 @@
   "source_url": "https://laist.com/news/animal-activists-target-long-beach"
  },
  {
+  "term": "Merchandiser",
+  "definition": "A machine that shows you prizes behind glass and makes you play for them.",
+  "section": "key",
+  "source_url": "https://en.wikipedia.org/wiki/Merchandiser"
+ },
+ {
   "term": "Miami Digger",
   "definition": "William Bartlett's motor-driven carnival digger of 1932. Also called the Nickel Digger.",
   "section": "nickels",
@@ -118,6 +154,12 @@
   "definition": "How often a machine is set to allow a win.",
   "section": "settings",
   "source_url": "https://arcade-museum.com/manuals-arcade/F/Fun-Zone-User-Manual-REV-1_00004.pdf"
+ },
+ {
+  "term": "Prize figure",
+  "definition": "A figure made to be won from a crane game, not sold new.",
+  "section": "figures",
+  "source_url": "https://mochiribbonjapan.com/blogs/blog/what-is-a-prize-figure"
  },
  {
   "term": "Prize game",

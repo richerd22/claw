@@ -190,5 +190,53 @@
   "answer": 1,
   "why": "It is named for the prize.",
   "section": "korea"
+ },
+ {
+  "q": "What did Crompton's not bother to do with the first coin pusher?",
+  "options": [
+   "Patent it",
+   "Paint it",
+   "Test it",
+   "Sell it"
+  ],
+  "answer": 0,
+  "why": "They expected it to last one season.",
+  "section": "penny"
+ },
+ {
+  "q": "What does the pon in gachapon mean?",
+  "options": [
+   "A prize",
+   "The capsule landing",
+   "A coin",
+   "Good luck"
+  ],
+  "answer": 1,
+  "why": "Gacha is the handle turning.",
+  "section": "capsule"
+ },
+ {
+  "q": "How often does Stacker's maker recommend a big win?",
+  "options": [
+   "Every 40 games",
+   "Every 100",
+   "Every 400",
+   "Every 2,000"
+  ],
+  "answer": 2,
+  "why": "With prizes worth about 200 plays.",
+  "section": "key"
+ },
+ {
+  "q": "What does the singer of Cannibal Corpse do with his claw machine prizes?",
+  "options": [
+   "Sells them",
+   "Burns them",
+   "Keeps them on the bus",
+   "Gives them to children"
+  ],
+  "answer": 3,
+  "why": "He saves up quarters on tour.",
+  "section": "masters"
  }
 ]
