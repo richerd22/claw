@@ -24,6 +24,6 @@ They're inexpensive and easy to grab.[^clw-delgado] A researcher who wrote a doc
 
 ### What did Toy Story do?
 
-It gave the machine a line everybody knows. In the 1995 film a crane game full of identical squeaky aliens stands in a pizza restaurant, and the aliens treat the claw as the power that decides their fate.[^clw-pixar]
+It gave the machine a line everybody knows. In the 1995 film a crane game full of identical squeaky aliens stands in a pizza restaurant, and the aliens treat the claw as the power that decides their fate.[^clw-tswiki]
 
-The film also shows a child winning three toys in two turns, which one writer on the subject has pointed out is the least realistic thing in a film about talking toys.[^clw-mel]
+How it came about is [its own story](/movie/). The film also shows a child winning three toys in two turns, which one writer on the subject has pointed out is the least realistic thing in a film about talking toys.[^clw-mel]

@@ -88,7 +88,14 @@
   "label": "The Claw",
   "detail": "A film gives the machine a congregation.",
   "era": "Claws",
-  "source_url": "https://breezewiki.discard.no/pixar/wiki/The_Claw"
+  "source_url": "https://en.wikipedia.org/wiki/Toy_Story"
+ },
+ {
+  "date": "1996",
+  "label": "Lobsters",
+  "detail": "The Lobster Zone puts live ones under the claw.",
+  "era": "Return",
+  "source_url": "https://laist.com/news/animal-activists-target-long-beach"
  },
  {
   "date": "2004",
@@ -96,6 +103,13 @@
   "detail": "The Supreme Court classes claw machines as gambling.",
   "era": "Law",
   "source_url": "https://www.khaosodenglish.com/news/2019/06/26/decade-old-ban-on-claw-machines-finally-enforced/"
+ },
+ {
+  "date": "2010-10",
+  "label": "Hooked",
+  "detail": "A Long Beach bar removes its lobster machine after protests.",
+  "era": "Return",
+  "source_url": "https://lbpost.com/esd/hi-lo/pets/live-lobster-game-gets-the-hook-in-long-beach/"
  },
  {
   "date": "2013",
@@ -152,6 +166,20 @@
   "detail": "New directions for claw machine businesses.",
   "era": "Law",
   "source_url": "https://www.legco.gov.hk/research-publications/english/essentials-2025ise09-regulation-of-claw-machine-venues-in-taiwan.htm"
+ },
+ {
+  "date": "2025-07-05",
+  "label": "Claw King",
+  "detail": "The largest claw machine is measured in Cebu.",
+  "era": "World",
+  "source_url": "https://guinnessworldrecords.com/world-records/98581-largest-claw-machine"
+ },
+ {
+  "date": "2025-08-18",
+  "label": "Lafufu",
+  "detail": "US safety officials warn about fake Labubu dolls.",
+  "era": "World",
+  "source_url": "https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors"
  },
  {
   "date": "2026-05",

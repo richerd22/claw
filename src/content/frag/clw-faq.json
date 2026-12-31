@@ -48,5 +48,25 @@
   "q": "Where is the biggest claw machine arcade?",
   "a": "An arcade in Yokohama, Japan, holds the Guinness record with 555 crane machines, set in July 2022.",
   "section": "japan"
+ },
+ {
+  "q": "Can you ask staff to move the prize in Japan?",
+  "a": "Yes. It's normal, and Japan's tourist office tells visitors so.",
+  "section": "japanplay"
+ },
+ {
+  "q": "Is there a claw machine with live lobsters?",
+  "a": "There was, in American bars from the 1990s, called the Lobster Zone. Protests removed most of them.",
+  "section": "lobster"
+ },
+ {
+  "q": "What is the largest claw machine in the world?",
+  "a": "Claw King, in Cebu City in the Philippines. It is 5.22 meters long and 3.88 meters high.",
+  "section": "giant"
+ },
+ {
+  "q": "Are claw machine toys safe for small children?",
+  "a": "Check for loose parts and a safety label first. Officials warned in 2025 that fake Labubu dolls could choke a child.",
+  "section": "fakes"
  }
 ]

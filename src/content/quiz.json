@@ -118,5 +118,53 @@
   "answer": 2,
   "why": "Yokohama, July 2022.",
   "section": "japan"
+ },
+ {
+  "q": "What was in the Lobster Zone?",
+  "options": [
+   "Plush lobsters",
+   "Live lobsters",
+   "Gift cards",
+   "Shells"
+  ],
+  "answer": 1,
+  "why": "The kitchen cooked it if you won.",
+  "section": "lobster"
+ },
+ {
+  "q": "What should you do if you're stuck at a Japanese crane game?",
+  "options": [
+   "Shake it",
+   "Ask the staff",
+   "Leave quietly",
+   "Call the police"
+  ],
+  "answer": 1,
+  "why": "They'll often move the prize.",
+  "section": "japanplay"
+ },
+ {
+  "q": "Where is the largest claw machine?",
+  "options": [
+   "Tokyo",
+   "Las Vegas",
+   "Cebu City",
+   "Seoul"
+  ],
+  "answer": 2,
+  "why": "It's 5.22 meters long.",
+  "section": "giant"
+ },
+ {
+  "q": "What do the Toy Story aliens think the claw is?",
+  "options": [
+   "A crane",
+   "Their master",
+   "A bird",
+   "A ride"
+  ],
+  "answer": 1,
+  "why": "It chooses who will go.",
+  "section": "movie"
  }
 ]

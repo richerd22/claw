@@ -10,7 +10,9 @@ Regularly, and always the same way: up through the prize chute.
 - **Titusville, Florida, 2018.** An off-duty firefighter eating dinner spotted a boy sitting calmly among the stuffed animals. He got his toy.[^clw-npr][^clw-kdka]
 - **Mason, Ohio, 2025.** A child at a community center was inside within about 30 seconds. Staff unplugged the machine and wheeled it into a shop so crews could work.[^clw-fox19]
 
-None of the three was seriously hurt.
+- **Webster Groves, Missouri, 2026.** A toddler got in while his mother looked away for about 15 seconds. He threw the balls around, laughed, and shook his head when they asked him to come out.[^clw-webster]
+
+None of them was seriously hurt.
 
 ### Is there a claw machine holiday?
 

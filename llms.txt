@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the claw machine: the 1926 Erie Digger, the FBI seizures of 1951, how the claw and its settings work, whether it's rigged, Japan's UFO Catchers, the rules country by country, and what to know before you play.
 
-Independent cited field guide, 5,909 words, 95 sources, updated December 2026. Independent. Not affiliated with any maker, operator, regulator, court or arcade. General information, not legal advice. Laws on prize games differ by place and change.
+Independent cited field guide, 7,261 words, 118 sources, updated December 2026. Independent. Not affiliated with any maker, operator, regulator, court or arcade. General information, not legal advice. Laws on prize games differ by place and change.
 
 ## Sections
 - [The digger](https://claw.cold.fyi/digger/): The claw machine started as a toy steam shovel in a glass box. You turned a crank, it bit into a pile of candy, and whatever stayed in the bucket was yours. The first one sold in numbers was the Erie Digger of 1926.
@@ -12,12 +12,17 @@ Independent cited field guide, 5,909 words, 95 sources, updated December 2026. I
 - [Inside the glass](https://claw.cold.fyi/inside/): Three motors move the claw and one electromagnet closes it. How hard it squeezes depends on how much electricity the machine sends to that magnet, and the machine decides that, not you.
 - [Is it rigged?](https://claw.cold.fyi/settings/): Most modern claw machines let the owner set how often the claw grips at full strength. Some work out the number from the profit the owner wants. Whether that makes it a rigged game, a fair business or a slot machine depends on who you ask and which country you're standing in.
 - [The UFO Catcher](https://claw.cold.fyi/japan/): Japan turned the claw machine from a lobby novelty into the thing that keeps arcades open. Sega's UFO Catcher of 1985 put the prizes at eye level, plush and anime licenses did the rest, and crane games now bring in most of what Japanese arcades earn.
+- [Playing in Japan](https://claw.cold.fyi/japanplay/): A Japanese crane game isn't a slower version of the one at home. You're not meant to lift the prize. You're meant to move it a little at a time, and when you're stuck you ask a member of staff, who will help.
 - [What's in the box](https://claw.cold.fyi/prizes/): The prize decides everything else: how heavy the claw has to be, what the law allows, and whether anybody stops to play. In most of the world it's an anonymous plush. In Japan it's the reason to go to the arcade.
+- [Fakes in the glass](https://claw.cold.fyi/fakes/): Whatever children want this year, a machine somewhere is full of copies of it. In 2025 that was Labubu, and safety officials in the United States and Britain warned that the fakes could choke a child.
+- [The one with real lobsters](https://claw.cold.fyi/lobster/): From the 1990s some American bars had a claw machine with live lobsters in it. Catch one and the kitchen cooked it. Animal welfare groups hated it, and most of them are gone.
 - [The claw business](https://claw.cold.fyi/money/): The store usually doesn't own the claw machine by its door. An operator does, and gives the store a cut. A good machine can earn hundreds of dollars a week. Listings from people selling their routes suggest many earn a lot less.
 - [Boom and ban](https://claw.cold.fyi/world/): In the last ten years, small shops containing nothing but claw machines have spread across East Asia by the thousand. Some governments cap the prizes. Some make the machine guarantee a win. Two treat it as gambling and send the police.
 - [What the law says](https://claw.cold.fyi/law/): Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.
 - [What the research says](https://claw.cold.fyi/research/): Nearly everybody played these as a child. Several studies find that people who played them more often report more gambling as adults. That's a link in people's memories, not proof that one causes the other. And the famous idea that near misses keep you playing is shakier than it sounds.
 - [Claws by phone](https://claw.cold.fyi/online/): You can now play a real claw machine in a warehouse on the other side of the world through a camera feed. If you win, somebody puts the prize in a box and posts it.
+- [The Claw is our master](https://claw.cold.fyi/movie/): Most people's idea of a claw machine comes from one scene in a 1995 film. It was invented in a single meeting, when somebody in the room said two words.
+- [The biggest and the most](https://claw.cold.fyi/giant/): The largest claw machine in the world is in the Philippines, and it's longer than most cars. The place with the most of them is in Yokohama.
 - [The odd stuff](https://claw.cold.fyi/odd/): Children keep climbing in. Japan has an official day for it. And customs officers in Thailand once opened a shipment of office furniture and found arcade machines.
 - [Before you put money in](https://claw.cold.fyi/before/): A claw machine sells a chance at a prize, and the owner usually sets the odds. Decide what the try is worth to you before the first coin.
 
@@ -30,6 +35,9 @@ Independent cited field guide, 5,909 words, 95 sources, updated December 2026. I
 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://slot.cold.fyi/ - The Slot: how slot machines work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
+- https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
 - https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
 - https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
