@@ -47,7 +47,8 @@
   "fakes": "Are claw machine toys real? Fake Labubus and how to check",
   "lobster": "Lobster Zone: the claw machine with live lobsters",
   "movie": "How the claw scene got into Toy Story",
-  "giant": "The largest claw machine in the world, drawn to scale"
+  "giant": "The largest claw machine in the world, drawn to scale",
+  "start": "How to start a claw machine business: costs, cuts and caveats"
  },
  "noticed": [
   [
@@ -145,6 +146,10 @@
   [
    "The aliens said ooooh",
    "/movie/#who-are-the-aliens-in-the-claw-machine"
+  ],
+  [
+   "A video said they made $1,000 in a week",
+   "/start/#what-do-the-videos-leave-out"
   ]
  ],
  "aliases": {
@@ -180,6 +185,7 @@
   "what-is-the-largest-claw-machine-in-the-world": "biggest giant world record",
   "what-was-wrong-with-the-fake-labubus": "labubu lafufu counterfeit",
   "how-did-the-claw-scene-get-into-toy-story": "aliens pixar movie pizza planet",
-  "can-you-ask-staff-to-move-the-prize": "japan help reset staff"
+  "can-you-ask-staff-to-move-the-prize": "japan help reset staff",
+  "how-much-does-it-cost-to-start-a-claw-machine-business": "start business route franchise buy side hustle passive income"
  }
 }

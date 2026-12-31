@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the claw machine: the 1926 Erie Digger, the FBI seizures of 1951, how the claw and its settings work, whether it's rigged, Japan's UFO Catchers, the rules country by country, and what to know before you play.
 
-Independent cited field guide, 7,261 words, 118 sources, updated December 2026. Independent. Not affiliated with any maker, operator, regulator, court or arcade. General information, not legal advice. Laws on prize games differ by place and change.
+Independent cited field guide, 7,659 words, 125 sources, updated December 2026. Independent. Not affiliated with any maker, operator, regulator, court or arcade. General information, not legal advice. Laws on prize games differ by place and change.
 
 ## Sections
 - [The digger](https://claw.cold.fyi/digger/): The claw machine started as a toy steam shovel in a glass box. You turned a crank, it bit into a pile of candy, and whatever stayed in the bucket was yours. The first one sold in numbers was the Erie Digger of 1926.
@@ -17,6 +17,7 @@ Independent cited field guide, 7,261 words, 118 sources, updated December 2026. 
 - [Fakes in the glass](https://claw.cold.fyi/fakes/): Whatever children want this year, a machine somewhere is full of copies of it. In 2025 that was Labubu, and safety officials in the United States and Britain warned that the fakes could choke a child.
 - [The one with real lobsters](https://claw.cold.fyi/lobster/): From the 1990s some American bars had a claw machine with live lobsters in it. Catch one and the kitchen cooked it. Animal welfare groups hated it, and most of them are gone.
 - [The claw business](https://claw.cold.fyi/money/): The store usually doesn't own the claw machine by its door. An operator does, and gives the store a cut. A good machine can earn hundreds of dollars a week. Listings from people selling their routes suggest many earn a lot less.
+- [Should you start one?](https://claw.cold.fyi/start/): There are a great many videos of people emptying claw machines and holding up the cash. There are far fewer of them restocking on a Tuesday. This is what the published numbers say, who published them, and what they leave out. It isn't advice.
 - [Boom and ban](https://claw.cold.fyi/world/): In the last ten years, small shops containing nothing but claw machines have spread across East Asia by the thousand. Some governments cap the prizes. Some make the machine guarantee a win. Two treat it as gambling and send the police.
 - [What the law says](https://claw.cold.fyi/law/): Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.
 - [What the research says](https://claw.cold.fyi/research/): Nearly everybody played these as a child. Several studies find that people who played them more often report more gambling as adults. That's a link in people's memories, not proof that one causes the other. And the famous idea that near misses keep you playing is shakier than it sounds.

@@ -211,6 +211,23 @@
  },
  {
   "n": 13,
+  "slug": "start",
+  "title": "Should you start one?",
+  "short": "There are a great many videos of people emptying claw machines and holding up the cash. There are far fewer of them restocking on a Tuesday. This is what the published numbers say, who published them, and what they leave out. It isn't advice.",
+  "url": "https://claw.cold.fyi/start/",
+  "words": 398,
+  "sources": [
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82
+  ]
+ },
+ {
+  "n": 14,
   "slug": "world",
   "title": "Boom and ban",
   "short": "In the last ten years, small shops containing nothing but claw machines have spread across East Asia by the thousand. Some governments cap the prizes. Some make the machine guarantee a win. Two treat it as gambling and send the police.",
@@ -219,33 +236,10 @@
   "sources": [
    29,
    39,
-   76,
-   77,
-   78,
-   79,
-   80,
-   81,
-   82,
    83,
    84,
    85,
    86,
-   87
-  ]
- },
- {
-  "n": 14,
-  "slug": "law",
-  "title": "What the law says",
-  "short": "Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.",
-  "url": "https://claw.cold.fyi/law/",
-  "words": 399,
-  "sources": [
-   8,
-   25,
-   27,
-   29,
-   81,
    87,
    88,
    89,
@@ -258,6 +252,29 @@
  },
  {
   "n": 15,
+  "slug": "law",
+  "title": "What the law says",
+  "short": "Almost everywhere, a claw machine is legal only because of a carve-out from gambling law, and the carve-out comes with conditions. They differ by country and, in the United States, by state.",
+  "url": "https://claw.cold.fyi/law/",
+  "words": 399,
+  "sources": [
+   8,
+   25,
+   27,
+   29,
+   88,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101
+  ]
+ },
+ {
+  "n": 16,
   "slug": "research",
   "title": "What the research says",
   "short": "Nearly everybody played these as a child. Several studies find that people who played them more often report more gambling as adults. That's a link in people's memories, not proof that one causes the other. And the famous idea that near misses keep you playing is shakier than it sounds.",
@@ -266,30 +283,30 @@
   "sources": [
    4,
    75,
-   95,
-   96,
-   97,
-   98,
-   99,
-   100
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
   ]
  },
  {
-  "n": 16,
+  "n": 17,
   "slug": "online",
   "title": "Claws by phone",
   "short": "You can now play a real claw machine in a warehouse on the other side of the world through a camera feed. If you win, somebody puts the prize in a box and posts it.",
   "url": "https://claw.cold.fyi/online/",
   "words": 212,
   "sources": [
-   101,
-   102,
-   103,
-   104
+   108,
+   109,
+   110,
+   111
   ]
  },
  {
-  "n": 17,
+  "n": 18,
   "slug": "movie",
   "title": "The Claw is our master",
   "short": "Most people's idea of a claw machine comes from one scene in a 1995 film. It was invented in a single meeting, when somebody in the room said two words.",
@@ -297,26 +314,26 @@
   "words": 227,
   "sources": [
    13,
-   105
+   112
   ]
  },
  {
-  "n": 18,
+  "n": 19,
   "slug": "giant",
   "title": "The biggest and the most",
   "short": "The largest claw machine in the world is in the Philippines, and it's longer than most cars. The place with the most of them is in Yokohama.",
   "url": "https://claw.cold.fyi/giant/",
   "words": 213,
   "sources": [
-   106,
-   107,
-   108,
-   109,
-   110
+   113,
+   114,
+   115,
+   116,
+   117
   ]
  },
  {
-  "n": 19,
+  "n": 20,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Children keep climbing in. Japan has an official day for it. And customs officers in Thailand once opened a shipment of office furniture and found arcade machines.",
@@ -328,18 +345,18 @@
    42,
    43,
    45,
-   82,
-   111,
-   112,
-   113,
-   114,
-   115,
-   116,
-   117
+   89,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124
   ]
  },
  {
-  "n": 20,
+  "n": 21,
   "slug": "before",
   "title": "Before you put money in",
   "short": "A claw machine sells a chance at a prize, and the owner usually sets the odds. Decide what the try is worth to you before the first coin.",
@@ -352,10 +369,10 @@
    38,
    39,
    43,
-   76,
-   81,
-   82,
-   118
+   83,
+   88,
+   89,
+   125
   ]
  }
 ]

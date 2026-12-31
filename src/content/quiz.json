@@ -166,5 +166,17 @@
   "answer": 1,
   "why": "It chooses who will go.",
   "section": "movie"
+ },
+ {
+  "q": "Who publishes most guides to starting a claw machine business?",
+  "options": [
+   "Universities",
+   "Companies that sell claw machines",
+   "The government",
+   "Supermarkets"
+  ],
+  "answer": 1,
+  "why": "Worth knowing when you read the income figures.",
+  "section": "start"
  }
 ]
